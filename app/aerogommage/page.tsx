@@ -1,3 +1,5 @@
+import { PageLinks } from "@/components/seo/seo-document";
+import { publishedSeoPages } from "@/lib/seo/registry";
 import Link from "next/link";
 import { ApplicationGrid } from "@/components/services/application-grid";
 import { BenefitList } from "@/components/services/benefit-list";
@@ -31,4 +33,5 @@ export default function AeroPage() { return <div className={`${styles.page} ${st
   <section className="content-section process-section"><div className="shell split-content"><SectionTitle eyebrow="Comment fonctionne l’aérogommage ?" title="Air comprimé, abrasif et basse pression" /><div className="prose"><p>L’abrasif est mélangé à de l’air comprimé puis projeté à basse pression sur la surface.</p><p>L’impact de l’abrasif permet de décoller progressivement la couche à retirer.</p><p>Nous adaptons l’abrasif, la pression et la distance de travail en fonction du support et du résultat souhaité.</p></div></div></section>
   <section className="content-section removable-section"><div className="shell"><SectionTitle eyebrow="Que peut-on retirer ?" title="Les couches et dépôts courants" /><div className="removable-grid">{removable.map((item, i) => <article key={item}><span>0{i + 1}</span><h3>{item}</h3></article>)}</div></div></section>
   <OnSiteSection /><DemoSection /><ProjectJourney />
+  <PageLinks pages={publishedSeoPages.filter(page => ["decapage-volets-bois","decapage-meubles","decapage-escaliers","decapage-poutres","nettoyage-pierre","nettoyage-terrasses"].includes(page.slug))} title="Explorez les projets par support" />
 </div>; }

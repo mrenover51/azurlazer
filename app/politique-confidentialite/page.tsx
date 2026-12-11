@@ -1,4 +1,5 @@
-﻿import Link from "next/link";
+import { ClarityPrivacy } from "@/components/analytics/clarity-privacy";
+import Link from "next/link";
 import { PageHero } from "@/components/ui/page-hero";
 import { administration, company } from "@/lib/company";
 import { pageMetadata } from "@/lib/metadata";
@@ -23,7 +24,7 @@ export default function PrivacyPage() {
       <Block title="Sécurité"><p>Le formulaire prévoit une validation serveur, une limitation de la taille des données et des fichiers, un contrôle des types et signatures de fichiers, un champ anti-robot, une vérification d’origine et des compteurs de limitation des demandes. Les clés d’envoi restent côté serveur. Les pièces ne sont pas publiées et le code n’enregistre pas leur contenu dans les journaux. Ces contrôles ne constituent pas une analyse antivirus. Les accès à la messagerie, le chiffrement HTTPS en production, les sauvegardes et une protection anti-abus au niveau de l’hébergeur doivent être vérifiés lors de la configuration définitive.</p></Block>
       <Block title="Vos droits"><p>Selon les conditions applicables, vous disposez des droits d’accès, de rectification, d’effacement, d’opposition, de limitation du traitement et de portabilité. Lorsque le traitement repose sur votre consentement, vous pouvez le retirer à tout moment sans remettre en cause la licéité du traitement antérieur. Ces droits peuvent être limités notamment par une obligation de conservation ou les droits de tiers.</p></Block>
       <Block title="Exercer vos droits et réclamation"><p>Écrivez à <a href={`mailto:${company.email}`}>{company.email}</a> en précisant votre demande et les informations permettant de retrouver vos échanges. Un justificatif d’identité ne sera demandé qu’en cas de doute raisonnable. Une réponse est apportée en principe sous un mois ; une prolongation motivée de deux mois peut s’appliquer aux demandes complexes ou nombreuses. Vous pouvez adresser une réclamation à la <a href="https://www.cnil.fr" target="_blank" rel="noreferrer">CNIL</a>.</p></Block>
-      <Block title="Cookies et stockage local"><p>Le code du site ne comporte pas de Google Analytics, Google Maps, Meta Pixel, Vercel Analytics, Vercel Speed Insights, vidéo externe intégrée ni stockage local à des fins de suivi. Leaflet affiche des tuiles cartographiques et la recherche interroge un service public ; aucun identifiant de suivi n’est ajouté par ces intégrations dans le code. Les polices et images sont servies par le site. Aucun traceur soumis au consentement n’a été identifié dans cette version : aucun bandeau n’est donc ajouté. Les éventuels journaux techniques et caches de navigation ne sont pas des outils publicitaires. Les services ou scripts ajoutés par l’hébergement devront être contrôlés en production ; tout ajout de traceurs soumis au consentement nécessitera leur blocage préalable et des choix d’acceptation, de refus et de retrait équivalents.</p></Block>
+      <ClarityPrivacy />
     </article></>;
 }
 function Block({ title, children }: { title: string; children: React.ReactNode }) {

@@ -1,0 +1,26 @@
+{
+  "communesWithin100km": 465,
+  "departments": {
+    "13": 23,
+    "83": 153,
+    "84": 3,
+    "06": 163,
+    "04": 123
+  },
+  "priorities": {
+    "P1": 19,
+    "P2": 83,
+    "P3": 363
+  },
+  "requestedCommunesReviewed": 61,
+  "requestedOutside": [],
+  "topics": 42,
+  "keywordsAndVariants": 176,
+  "opportunities": 19530,
+  "existingPagesOptimized": 9,
+  "newPages": 15,
+  "indexablePages": 23,
+  "plannedPages": 46,
+  "plannedPhase2": 26,
+  "plannedPhase3": 20
+}

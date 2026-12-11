@@ -1,3 +1,5 @@
+import { PageLinks } from "@/components/seo/seo-document";
+import { publishedSeoPages } from "@/lib/seo/registry";
 import Link from "next/link";
 import { ApplicationGrid } from "@/components/services/application-grid";
 import { BenefitList } from "@/components/services/benefit-list";
@@ -33,4 +35,5 @@ export default function LaserPage() { return <div className={`${styles.page} ${s
   <section className="content-section process-section"><div className="shell"><SectionTitle eyebrow="Comment fonctionne le laser ?" title="Une action progressive sur la couche à retirer" intro="Le faisceau laser est dirigé vers la surface à traiter. Son énergie agit sur la couche indésirable et permet de la retirer progressivement." /><p className="process-intro">Avant chaque intervention, nous déterminons :</p><div className="process-grid">{steps.map(([title, text], i) => <article key={title}><span>0{i + 1}</span><h3>{title}</h3><p>{text}</p></article>)}</div></div></section>
   <div className={`shell ${styles.credits}`}><p>Photographies de nettoyage laser : <a href="https://www.dvidshub.net/image/6459434/frce-explores-new-technology-using-lasers-remove-corrosion-and-coatings-metallic-components">Kimberly Koonce</a> et <a href="https://www.dvidshub.net/image/5175837/new-laser-cleans-up-corrosion">Zachary Heal</a> / DVIDS, domaine public. Illustrations externes, pas des chantiers AZUR LASER.</p><p lang="en">The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.</p></div>
   <OnSiteSection /><DemoSection /><ProjectJourney />
+  <PageLinks pages={publishedSeoPages.filter(page => ["decapage-portails","nettoyage-pieces-mecaniques","decapage-helices-bateau"].includes(page.slug))} title="Explorez les projets par support" />
 </div>; }

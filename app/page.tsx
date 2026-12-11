@@ -1,3 +1,5 @@
+import { PageLinks } from "@/components/seo/seo-document";
+import { publishedSeoPages } from "@/lib/seo/registry";
 import Link from "next/link";
 import Image, { type StaticImageData } from "next/image";
 import { Hero } from "@/components/hero";
@@ -31,6 +33,7 @@ export default function Home() { return <>
   <section className="content-section individuals-section"><div className="shell split-content"><SectionTitle eyebrow="Pour les particuliers" title="Donnez une nouvelle vie à vos surfaces et objets" intro="Portails, volets, mobilier, poutres, escaliers ou pièces métalliques : nous étudions la solution adaptée." /><div><p className="body-large">Nous pouvons intervenir directement sur place lorsque le projet le permet, afin de vous éviter le transport et la manutention de vos éléments.</p><Link className="primary-button" href="/contact">Soumettre mon projet →</Link></div></div></section>
   <ProjectJourney />
   <section className="home-area"><div className="shell"><div><p className="section-eyebrow"><span />Fréjus · Var · PACA</p><h2>Intervention sur site région PACA</h2></div><p>Basée à proximité de Fréjus, AZUR LASER intervient dans le Var et les Alpes-Maritimes, principalement dans un rayon d’environ 100 km autour de Fréjus. Les autres projets en région PACA sont étudiés sur demande.</p><Link className="text-link" href="/zone-intervention">Voir la zone d’intervention →</Link></div></section>
+  <PageLinks pages={publishedSeoPages.filter(page => ["decapage-volets-bois","decapage-portails","nettoyage-pieces-mecaniques"].includes(page.slug))} title="Explorez les projets par support" />
 </>; }
 
 function ServiceCard({ href, title, index, image, imageAlt, children }: { href: string; title: string; index: string; image: StaticImageData; imageAlt: string; children: React.ReactNode }) {

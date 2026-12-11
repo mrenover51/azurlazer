@@ -1,8 +1,8 @@
 import type { MetadataRoute } from "next";
 import { company } from "@/lib/company";
+import { publishedSeoPages, seoPath } from "@/lib/seo/registry";
 
-const paths = ["", "/decapage-laser", "/aerogommage", "/professionnels", "/realisations", "/zone-intervention", "/contact", "/politique-confidentialite"];
+const paths = ["", "/decapage-laser", "/aerogommage", "/professionnels", "/realisations", "/zone-intervention", "/contact", "/politique-confidentialite", "/prestations", "/secteurs", "/conseils"];
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = company.siteUrl || "http://localhost:3000";
-  return paths.map((path, index) => ({ url: `${base}${path}`, changeFrequency: index === 0 ? "weekly" : "monthly", priority: index === 0 ? 1 : path === "/contact" ? .9 : .7 }));
+  return [...paths, ...publishedSeoPages.map(seoPath)].map(path => ({ url: `${company.siteUrl}${path}` }));
 }

@@ -3,6 +3,8 @@ import { PageHero } from "@/components/ui/page-hero";
 import { InterventionExplorer } from "@/components/intervention/intervention-explorer";
 import styles from "@/components/intervention/intervention.module.css";
 import { pageMetadata } from "@/lib/metadata";
+import { PageLinks } from "@/components/seo/seo-document";
+import { publishedSeoPages } from "@/lib/seo/registry";
 
 export const metadata = pageMetadata(
   "Zone d’intervention — Fréjus, Var et Alpes-Maritimes",
@@ -20,5 +22,6 @@ export default function ZonePage() {
       <div><p className="section-eyebrow"><span />Étudions votre demande</p><h2 id="outside-zone-heading">Votre ville n’est pas dans la liste ?</h2><p>Envoyez-nous votre localisation et quelques photos de votre projet. Nous étudierons les possibilités d’intervention.</p></div>
       <Link className="primary-button" href="/contact">Parler de mon projet <span aria-hidden="true">→</span></Link>
     </div></section>
+    <PageLinks pages={publishedSeoPages.filter(page => page.section === "zone-intervention")} title="Nos secteurs d’intervention" />
   </>;
 }

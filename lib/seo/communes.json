@@ -1,0 +1,9008 @@
+{
+  "source": "https://geo.api.gouv.fr/communes?fields=nom,code,codeDepartement,codesPostaux,centre,population&format=json&geometry=centre",
+  "retrievedAt": "2026-12-11T21:23:20.492Z",
+  "method": "Haversine; Earth mean radius 6371.0088 km; geographic commune centres; metropolitan and overseas French communes returned by API",
+  "reference": {
+    "nom": "Fréjus",
+    "code": "83061",
+    "codeDepartement": "83",
+    "codesPostaux": [
+      "83370",
+      "83600"
+    ],
+    "centre": {
+      "type": "Point",
+      "coordinates": [
+        6.7848,
+        43.4553
+      ]
+    },
+    "population": 59719
+  },
+  "totalFetched": 34969,
+  "communes": [
+    {
+      "nom": "Fréjus",
+      "code": "83061",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83370",
+        "83600"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7848,
+          43.4553
+        ]
+      },
+      "population": 59719,
+      "distanceKm": 0
+    },
+    {
+      "nom": "Saint-Raphaël",
+      "code": "83118",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83530",
+        "83700"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8483,
+          43.4582
+        ]
+      },
+      "population": 37113,
+      "distanceKm": 5.135588082470674
+    },
+    {
+      "nom": "Puget-sur-Argens",
+      "code": "83099",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83480"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6861,
+          43.4712
+        ]
+      },
+      "population": 8602,
+      "distanceKm": 8.159638819080838
+    },
+    {
+      "nom": "Les Adrets-de-l'Estérel",
+      "code": "83001",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83600"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8177,
+          43.5385
+        ]
+      },
+      "population": 2775,
+      "distanceKm": 9.62452842842279
+    },
+    {
+      "nom": "Bagnols-en-Forêt",
+      "code": "83008",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83600"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7089,
+          43.5328
+        ]
+      },
+      "population": 3194,
+      "distanceKm": 10.571137530066109
+    },
+    {
+      "nom": "Roquebrune-sur-Argens",
+      "code": "83107",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83380",
+        "83520"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6525,
+          43.4282
+        ]
+      },
+      "population": 15442,
+      "distanceKm": 11.098275948408393
+    },
+    {
+      "nom": "Théoule-sur-Mer",
+      "code": "06138",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06590"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9303,
+          43.499
+        ]
+      },
+      "population": 1477,
+      "distanceKm": 12.706062827589264
+    },
+    {
+      "nom": "Mandelieu-la-Napoule",
+      "code": "06079",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06210"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.918,
+          43.5334
+        ]
+      },
+      "population": 21640,
+      "distanceKm": 13.815400684107797
+    },
+    {
+      "nom": "Tanneron",
+      "code": "83133",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8538,
+          43.5732
+        ]
+      },
+      "population": 1750,
+      "distanceKm": 14.241789229551294
+    },
+    {
+      "nom": "Saint-Paul-en-Forêt",
+      "code": "83117",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6822,
+          43.5681
+        ]
+      },
+      "population": 1735,
+      "distanceKm": 15.025961164865206
+    },
+    {
+      "nom": "Montauroux",
+      "code": "83081",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7993,
+          43.5936
+        ]
+      },
+      "population": 7183,
+      "distanceKm": 15.422652212594842
+    },
+    {
+      "nom": "Le Muy",
+      "code": "83086",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83490"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5844,
+          43.468
+        ]
+      },
+      "population": 10118,
+      "distanceKm": 16.23566689805471
+    },
+    {
+      "nom": "Callian",
+      "code": "83029",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7601,
+          43.6069
+        ]
+      },
+      "population": 3823,
+      "distanceKm": 16.974371847322608
+    },
+    {
+      "nom": "Sainte-Maxime",
+      "code": "83115",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83120"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6139,
+          43.3584
+        ]
+      },
+      "population": 14118,
+      "distanceKm": 17.51267575800873
+    },
+    {
+      "nom": "Tourrettes",
+      "code": "83138",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7252,
+          43.609
+        ]
+      },
+      "population": 2972,
+      "distanceKm": 17.753201922641622
+    },
+    {
+      "nom": "Pégomas",
+      "code": "06090",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06580"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9213,
+          43.5886
+        ]
+      },
+      "population": 8240,
+      "distanceKm": 18.461543522977912
+    },
+    {
+      "nom": "Fayence",
+      "code": "83055",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6762,
+          43.6118
+        ]
+      },
+      "population": 6157,
+      "distanceKm": 19.480077603515134
+    },
+    {
+      "nom": "La Roquette-sur-Siagne",
+      "code": "06108",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06550"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9475,
+          43.5853
+        ]
+      },
+      "population": 5669,
+      "distanceKm": 19.52066051995539
+    },
+    {
+      "nom": "Le Tignet",
+      "code": "06140",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06530"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8538,
+          43.6257
+        ]
+      },
+      "population": 3212,
+      "distanceKm": 19.747030922713602
+    },
+    {
+      "nom": "La Motte",
+      "code": "83085",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83920"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5506,
+          43.5091
+        ]
+      },
+      "population": 3071,
+      "distanceKm": 19.820052447304576
+    },
+    {
+      "nom": "Auribeau-sur-Siagne",
+      "code": "06007",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06810"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9118,
+          43.6105
+        ]
+      },
+      "population": 3401,
+      "distanceKm": 20.065808752997185
+    },
+    {
+      "nom": "Peymeinade",
+      "code": "06095",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06530"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8807,
+          43.6289
+        ]
+      },
+      "population": 8514,
+      "distanceKm": 20.79355849782105
+    },
+    {
+      "nom": "Cannes",
+      "code": "06029",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06150",
+        "06400"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0152,
+          43.5454
+        ]
+      },
+      "population": 74350,
+      "distanceKm": 21.11208727429405
+    },
+    {
+      "nom": "Callas",
+      "code": "83028",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83830"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5735,
+          43.5687
+        ]
+      },
+      "population": 2124,
+      "distanceKm": 21.1978672645906
+    },
+    {
+      "nom": "Le Cannet",
+      "code": "06030",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06110"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.001,
+          43.5745
+        ]
+      },
+      "population": 41938,
+      "distanceKm": 21.900302082330256
+    },
+    {
+      "nom": "Spéracèdes",
+      "code": "06137",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06530"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8573,
+          43.652
+        ]
+      },
+      "population": 1241,
+      "distanceKm": 22.638956487749898
+    },
+    {
+      "nom": "Saint-Cézaire-sur-Siagne",
+      "code": "06118",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06530"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8049,
+          43.6592
+        ]
+      },
+      "population": 4056,
+      "distanceKm": 22.730456617480815
+    },
+    {
+      "nom": "Claviers",
+      "code": "83041",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83830"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5845,
+          43.5998
+        ]
+      },
+      "population": 727,
+      "distanceKm": 22.78029803053826
+    },
+    {
+      "nom": "Le Plan-de-la-Tour",
+      "code": "83094",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83120"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5462,
+          43.337
+        ]
+      },
+      "population": 3125,
+      "distanceKm": 23.338411042354394
+    },
+    {
+      "nom": "Mougins",
+      "code": "06085",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06250"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0046,
+          43.5931
+        ]
+      },
+      "population": 19782,
+      "distanceKm": 23.42726241128385
+    },
+    {
+      "nom": "Mouans-Sartoux",
+      "code": "06084",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06370"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9677,
+          43.6192
+        ]
+      },
+      "population": 11015,
+      "distanceKm": 23.441607098103887
+    },
+    {
+      "nom": "Saint-Tropez",
+      "code": "83119",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83990"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6638,
+          43.2619
+        ]
+      },
+      "population": 3582,
+      "distanceKm": 23.62554915306018
+    },
+    {
+      "nom": "Cabris",
+      "code": "06026",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06530"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8782,
+          43.6602
+        ]
+      },
+      "population": 1450,
+      "distanceKm": 23.99477195959207
+    },
+    {
+      "nom": "Les Arcs",
+      "code": "83004",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83460"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4862,
+          43.4533
+        ]
+      },
+      "population": 8109,
+      "distanceKm": 24.103732276860686
+    },
+    {
+      "nom": "Seillans",
+      "code": "83124",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6024,
+          43.6326
+        ]
+      },
+      "population": 2941,
+      "distanceKm": 24.592779182645803
+    },
+    {
+      "nom": "Trans-en-Provence",
+      "code": "83141",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83720"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4869,
+          43.5025
+        ]
+      },
+      "population": 6905,
+      "distanceKm": 24.60274593073384
+    },
+    {
+      "nom": "Grasse",
+      "code": "06069",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06130",
+        "06520"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.937,
+          43.656
+        ]
+      },
+      "population": 50970,
+      "distanceKm": 25.4650250883238
+    },
+    {
+      "nom": "Vallauris",
+      "code": "06155",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06220"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0604,
+          43.5787
+        ]
+      },
+      "population": 29259,
+      "distanceKm": 26.117884902965947
+    },
+    {
+      "nom": "Figanières",
+      "code": "83056",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83830"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4915,
+          43.5642
+        ]
+      },
+      "population": 2762,
+      "distanceKm": 26.5726083069715
+    },
+    {
+      "nom": "Vidauban",
+      "code": "83148",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83550"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4599,
+          43.4071
+        ]
+      },
+      "population": 12608,
+      "distanceKm": 26.777480978008718
+    },
+    {
+      "nom": "Draguignan",
+      "code": "83050",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83300"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4651,
+          43.5346
+        ]
+      },
+      "population": 40826,
+      "distanceKm": 27.254368360005774
+    },
+    {
+      "nom": "Valbonne",
+      "code": "06152",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06560"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0291,
+          43.6267
+        ]
+      },
+      "population": 11939,
+      "distanceKm": 27.404165664421296
+    },
+    {
+      "nom": "Saint-Vallier-de-Thiey",
+      "code": "06130",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06460"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8516,
+          43.6994
+        ]
+      },
+      "population": 3658,
+      "distanceKm": 27.670972966783385
+    },
+    {
+      "nom": "Bargemon",
+      "code": "83011",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83830"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5439,
+          43.6344
+        ]
+      },
+      "population": 1433,
+      "distanceKm": 27.81351869893278
+    },
+    {
+      "nom": "Châteauneuf-Grasse",
+      "code": "06038",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06740"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9792,
+          43.6626
+        ]
+      },
+      "population": 3815,
+      "distanceKm": 27.869616199626314
+    },
+    {
+      "nom": "Mons",
+      "code": "83080",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7054,
+          43.7041
+        ]
+      },
+      "population": 909,
+      "distanceKm": 28.3950119235921
+    },
+    {
+      "nom": "Taradeau",
+      "code": "83134",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83460"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4283,
+          43.4657
+        ]
+      },
+      "population": 1945,
+      "distanceKm": 28.796611398942346
+    },
+    {
+      "nom": "Opio",
+      "code": "06089",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06650"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0094,
+          43.6574
+        ]
+      },
+      "population": 2527,
+      "distanceKm": 28.85450687134935
+    },
+    {
+      "nom": "Gassin",
+      "code": "83065",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83580"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5876,
+          43.2385
+        ]
+      },
+      "population": 2687,
+      "distanceKm": 28.903755614519547
+    },
+    {
+      "nom": "Ramatuelle",
+      "code": "83101",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83350"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6449,
+          43.2115
+        ]
+      },
+      "population": 1888,
+      "distanceKm": 29.375999426348418
+    },
+    {
+      "nom": "Grimaud",
+      "code": "83068",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83310"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5097,
+          43.2822
+        ]
+      },
+      "population": 4587,
+      "distanceKm": 29.410408077310073
+    },
+    {
+      "nom": "Antibes",
+      "code": "06004",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06160",
+        "06600"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1048,
+          43.5823
+        ]
+      },
+      "population": 77637,
+      "distanceKm": 29.41417769698163
+    },
+    {
+      "nom": "Escragnolles",
+      "code": "06058",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06460"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7758,
+          43.7236
+        ]
+      },
+      "population": 622,
+      "distanceKm": 29.842444197513302
+    },
+    {
+      "nom": "La Garde-Freinet",
+      "code": "83063",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83680"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4603,
+          43.3251
+        ]
+      },
+      "population": 1862,
+      "distanceKm": 29.95237141909153
+    },
+    {
+      "nom": "Biot",
+      "code": "06018",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06410"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0821,
+          43.6273
+        ]
+      },
+      "population": 10511,
+      "distanceKm": 30.65976371269678
+    },
+    {
+      "nom": "Le Rouret",
+      "code": "06112",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06650"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0081,
+          43.6803
+        ]
+      },
+      "population": 4209,
+      "distanceKm": 30.81572355065018
+    },
+    {
+      "nom": "Le Bar-sur-Loup",
+      "code": "06010",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06620"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9674,
+          43.6993
+        ]
+      },
+      "population": 2974,
+      "distanceKm": 30.86236664687726
+    },
+    {
+      "nom": "Cogolin",
+      "code": "83042",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83310"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5319,
+          43.2406
+        ]
+      },
+      "population": 12301,
+      "distanceKm": 31.43464664706283
+    },
+    {
+      "nom": "La Roque-Esclapon",
+      "code": "83109",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83840"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6479,
+          43.721
+        ]
+      },
+      "population": 261,
+      "distanceKm": 31.53490523359655
+    },
+    {
+      "nom": "Montferrat",
+      "code": "83082",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83131"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4774,
+          43.6336
+        ]
+      },
+      "population": 1719,
+      "distanceKm": 31.73204267658486
+    },
+    {
+      "nom": "Roquefort-les-Pins",
+      "code": "06105",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06330"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0565,
+          43.6723
+        ]
+      },
+      "population": 7292,
+      "distanceKm": 32.58013740138699
+    },
+    {
+      "nom": "Caussols",
+      "code": "06037",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06460"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9071,
+          43.7387
+        ]
+      },
+      "population": 332,
+      "distanceKm": 33.01581290733543
+    },
+    {
+      "nom": "Villeneuve-Loubet",
+      "code": "06161",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06270"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0984,
+          43.647
+        ]
+      },
+      "population": 17548,
+      "distanceKm": 33.06197165129419
+    },
+    {
+      "nom": "Gourdon",
+      "code": "06068",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06620"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9622,
+          43.7266
+        ]
+      },
+      "population": 367,
+      "distanceKm": 33.379382122864826
+    },
+    {
+      "nom": "La Croix-Valmer",
+      "code": "83048",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.588,
+          43.1909
+        ]
+      },
+      "population": 3855,
+      "distanceKm": 33.4335379780819
+    },
+    {
+      "nom": "Châteaudouble",
+      "code": "83038",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83300"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.442,
+          43.6259
+        ]
+      },
+      "population": 476,
+      "distanceKm": 33.516032988981706
+    },
+    {
+      "nom": "Lorgues",
+      "code": "83072",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3588,
+          43.4734
+        ]
+      },
+      "population": 9849,
+      "distanceKm": 34.43943681901229
+    },
+    {
+      "nom": "La Bastide",
+      "code": "83013",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83840"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6327,
+          43.7464
+        ]
+      },
+      "population": 227,
+      "distanceKm": 34.60847992399294
+    },
+    {
+      "nom": "Le Cannet-des-Maures",
+      "code": "83031",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83340"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3703,
+          43.3695
+        ]
+      },
+      "population": 5140,
+      "distanceKm": 34.81396028666527
+    },
+    {
+      "nom": "Bargème",
+      "code": "83010",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83840"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5697,
+          43.7279
+        ]
+      },
+      "population": 207,
+      "distanceKm": 34.91267832860437
+    },
+    {
+      "nom": "Caille",
+      "code": "06028",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06750"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7544,
+          43.7686
+        ]
+      },
+      "population": 441,
+      "distanceKm": 34.92328324241489
+    },
+    {
+      "nom": "Séranon",
+      "code": "06134",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06750"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6892,
+          43.7655
+        ]
+      },
+      "population": 540,
+      "distanceKm": 35.34101652382514
+    },
+    {
+      "nom": "Tourrettes-sur-Loup",
+      "code": "06148",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06140"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0353,
+          43.718
+        ]
+      },
+      "population": 4165,
+      "distanceKm": 35.50127305664911
+    },
+    {
+      "nom": "Andon",
+      "code": "06003",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06750"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8211,
+          43.7755
+        ]
+      },
+      "population": 665,
+      "distanceKm": 35.7243868775726
+    },
+    {
+      "nom": "La Môle",
+      "code": "83079",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83310"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4835,
+          43.2202
+        ]
+      },
+      "population": 1535,
+      "distanceKm": 35.73755427633073
+    },
+    {
+      "nom": "Flayosc",
+      "code": "83058",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83780"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3577,
+          43.5441
+        ]
+      },
+      "population": 4673,
+      "distanceKm": 35.83635327228469
+    },
+    {
+      "nom": "Comps-sur-Artuby",
+      "code": "83044",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83840"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.506,
+          43.7075
+        ]
+      },
+      "population": 339,
+      "distanceKm": 35.92702760180818
+    },
+    {
+      "nom": "La Colle-sur-Loup",
+      "code": "06044",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06480"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0975,
+          43.6869
+        ]
+      },
+      "population": 8202,
+      "distanceKm": 36.02556589573711
+    },
+    {
+      "nom": "Cipières",
+      "code": "06041",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06620"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9229,
+          43.7665
+        ]
+      },
+      "population": 393,
+      "distanceKm": 36.34622570381118
+    },
+    {
+      "nom": "Cavalaire-sur-Mer",
+      "code": "83036",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83240"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5215,
+          43.1797
+        ]
+      },
+      "population": 8121,
+      "distanceKm": 37.3213396405497
+    },
+    {
+      "nom": "La Martre",
+      "code": "83074",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83840"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5914,
+          43.7631
+        ]
+      },
+      "population": 226,
+      "distanceKm": 37.60137137016904
+    },
+    {
+      "nom": "Les Mayons",
+      "code": "83075",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83340"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3621,
+          43.3117
+        ]
+      },
+      "population": 625,
+      "distanceKm": 37.70752181906195
+    },
+    {
+      "nom": "Saint-Paul-de-Vence",
+      "code": "06128",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06570"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1196,
+          43.6928
+        ]
+      },
+      "population": 3203,
+      "distanceKm": 37.747396022863114
+    },
+    {
+      "nom": "Courmes",
+      "code": "06049",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06620"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0196,
+          43.7514
+        ]
+      },
+      "population": 109,
+      "distanceKm": 37.96686300034547
+    },
+    {
+      "nom": "Cagnes-sur-Mer",
+      "code": "06027",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06800"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1502,
+          43.6712
+        ]
+      },
+      "population": 53354,
+      "distanceKm": 37.98864731748283
+    },
+    {
+      "nom": "Valderoure",
+      "code": "06154",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06750"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7038,
+          43.7943
+        ]
+      },
+      "population": 539,
+      "distanceKm": 38.254804899229484
+    },
+    {
+      "nom": "Ampus",
+      "code": "83003",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83111"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3683,
+          43.6218
+        ]
+      },
+      "population": 919,
+      "distanceKm": 38.339058147080884
+    },
+    {
+      "nom": "Le Luc",
+      "code": "83073",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83340"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3107,
+          43.3855
+        ]
+      },
+      "population": 11310,
+      "distanceKm": 39.069003098723535
+    },
+    {
+      "nom": "Le Thoronet",
+      "code": "83136",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83340"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2905,
+          43.4585
+        ]
+      },
+      "population": 2631,
+      "distanceKm": 39.89925710242729
+    },
+    {
+      "nom": "Châteauvieux",
+      "code": "83040",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83840"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5959,
+          43.7874
+        ]
+      },
+      "population": 78,
+      "distanceKm": 39.935924652340844
+    },
+    {
+      "nom": "Saint-Antonin-du-Var",
+      "code": "83154",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2935,
+          43.5071
+        ]
+      },
+      "population": 870,
+      "distanceKm": 40.055871028915135
+    },
+    {
+      "nom": "Brenon",
+      "code": "83022",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83840"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5365,
+          43.7691
+        ]
+      },
+      "population": 24,
+      "distanceKm": 40.213484032025846
+    },
+    {
+      "nom": "Vence",
+      "code": "06157",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06140"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0995,
+          43.7373
+        ]
+      },
+      "population": 19917,
+      "distanceKm": 40.31752150563445
+    },
+    {
+      "nom": "Gréolières",
+      "code": "06070",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06620"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9296,
+          43.8037
+        ]
+      },
+      "population": 631,
+      "distanceKm": 40.45534457392727
+    },
+    {
+      "nom": "Rayol-Canadel-sur-Mer",
+      "code": "83152",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83820"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4744,
+          43.1664
+        ]
+      },
+      "population": 639,
+      "distanceKm": 40.776261085585595
+    },
+    {
+      "nom": "Saint-Laurent-du-Var",
+      "code": "06123",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06700"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1822,
+          43.6865
+        ]
+      },
+      "population": 32172,
+      "distanceKm": 41.06000845199128
+    },
+    {
+      "nom": "Tourtour",
+      "code": "83139",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83690"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3098,
+          43.594
+        ]
+      },
+      "population": 581,
+      "distanceKm": 41.285711290247875
+    },
+    {
+      "nom": "Peyroules",
+      "code": "04148",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04120"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6495,
+          43.8168
+        ]
+      },
+      "population": 255,
+      "distanceKm": 41.64560733176701
+    },
+    {
+      "nom": "Trigance",
+      "code": "83142",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83840"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.438,
+          43.7365
+        ]
+      },
+      "population": 232,
+      "distanceKm": 41.92425850427954
+    },
+    {
+      "nom": "La Gaude",
+      "code": "06065",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06610"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1605,
+          43.7177
+        ]
+      },
+      "population": 7265,
+      "distanceKm": 42.03544663855952
+    },
+    {
+      "nom": "Saint-Auban",
+      "code": "06116",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06850"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7367,
+          43.8319
+        ]
+      },
+      "population": 194,
+      "distanceKm": 42.054546756356146
+    },
+    {
+      "nom": "Villecroze",
+      "code": "83149",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83690"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2855,
+          43.5649
+        ]
+      },
+      "population": 1514,
+      "distanceKm": 42.06962179083909
+    },
+    {
+      "nom": "Gonfaron",
+      "code": "83067",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83590"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2978,
+          43.3149
+        ]
+      },
+      "population": 4496,
+      "distanceKm": 42.33849869702802
+    },
+    {
+      "nom": "Coursegoules",
+      "code": "06050",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06140"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0384,
+          43.7898
+        ]
+      },
+      "population": 564,
+      "distanceKm": 42.42815846008573
+    },
+    {
+      "nom": "Collobrières",
+      "code": "83043",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83610"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3454,
+          43.2446
+        ]
+      },
+      "population": 1870,
+      "distanceKm": 42.55841039613078
+    },
+    {
+      "nom": "Le Bourguet",
+      "code": "83020",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83840"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5017,
+          43.7798
+        ]
+      },
+      "population": 42,
+      "distanceKm": 42.67713294361341
+    },
+    {
+      "nom": "Le Mas",
+      "code": "06081",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06910"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8572,
+          43.8388
+        ]
+      },
+      "population": 97,
+      "distanceKm": 43.039365684122274
+    },
+    {
+      "nom": "Le Lavandou",
+      "code": "83070",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83980"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4015,
+          43.1669
+        ]
+      },
+      "population": 6646,
+      "distanceKm": 44.61146987656681
+    },
+    {
+      "nom": "La Garde",
+      "code": "04092",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04120"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5662,
+          43.8256
+        ]
+      },
+      "population": 121,
+      "distanceKm": 44.775623165552865
+    },
+    {
+      "nom": "Cabasse",
+      "code": "83026",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83340"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2303,
+          43.4275
+        ]
+      },
+      "population": 2020,
+      "distanceKm": 44.87479272481201
+    },
+    {
+      "nom": "Saint-Jeannet",
+      "code": "06122",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06640"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1477,
+          43.7619
+        ]
+      },
+      "population": 4453,
+      "distanceKm": 44.899682235115556
+    },
+    {
+      "nom": "Entrecasteaux",
+      "code": "83051",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83570"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2324,
+          43.5085
+        ]
+      },
+      "population": 1118,
+      "distanceKm": 44.959651165939654
+    },
+    {
+      "nom": "Gars",
+      "code": "06063",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06850"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8202,
+          43.8612
+        ]
+      },
+      "population": 65,
+      "distanceKm": 45.22383548937752
+    },
+    {
+      "nom": "Pignans",
+      "code": "83092",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83790"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2625,
+          43.2997
+        ]
+      },
+      "population": 4838,
+      "distanceKm": 45.621180598441164
+    },
+    {
+      "nom": "Salernes",
+      "code": "83121",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83690"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2379,
+          43.5646
+        ]
+      },
+      "population": 4019,
+      "distanceKm": 45.74843352392082
+    },
+    {
+      "nom": "Briançonnet",
+      "code": "06024",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06850"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7325,
+          43.8654
+        ]
+      },
+      "population": 165,
+      "distanceKm": 45.794767854205354
+    },
+    {
+      "nom": "Bézaudun-les-Alpes",
+      "code": "06017",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0908,
+          43.8026
+        ]
+      },
+      "population": 256,
+      "distanceKm": 45.80298892028593
+    },
+    {
+      "nom": "Aiglun",
+      "code": "06001",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06910"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9348,
+          43.8552
+        ]
+      },
+      "population": 104,
+      "distanceKm": 46.07526399897062
+    },
+    {
+      "nom": "Soleilhas",
+      "code": "04210",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04120"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6521,
+          43.8611
+        ]
+      },
+      "population": 95,
+      "distanceKm": 46.36853210613608
+    },
+    {
+      "nom": "Gattières",
+      "code": "06064",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1675,
+          43.769
+        ]
+      },
+      "population": 4358,
+      "distanceKm": 46.54051658394813
+    },
+    {
+      "nom": "Nice",
+      "code": "06088",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06000",
+        "06100",
+        "06200",
+        "06300"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2528,
+          43.7032
+        ]
+      },
+      "population": 357737,
+      "distanceKm": 46.70117923180066
+    },
+    {
+      "nom": "Flassans-sur-Issole",
+      "code": "83057",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83340"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2169,
+          43.372
+        ]
+      },
+      "population": 3706,
+      "distanceKm": 46.796898273639215
+    },
+    {
+      "nom": "Les Mujouls",
+      "code": "06087",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06910"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8649,
+          43.8728
+        ]
+      },
+      "population": 37,
+      "distanceKm": 46.86892356941589
+    },
+    {
+      "nom": "La Roque-en-Provence",
+      "code": "06107",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06910"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9916,
+          43.8494
+        ]
+      },
+      "population": 67,
+      "distanceKm": 46.874116910559465
+    },
+    {
+      "nom": "Conségudes",
+      "code": "06047",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0395,
+          43.8395
+        ]
+      },
+      "population": 103,
+      "distanceKm": 47.38216273107298
+    },
+    {
+      "nom": "Vérignon",
+      "code": "83147",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83630"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2653,
+          43.658
+        ]
+      },
+      "population": 8,
+      "distanceKm": 47.54446510465384
+    },
+    {
+      "nom": "Bormes-les-Mimosas",
+      "code": "83019",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83230"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3615,
+          43.1575
+        ]
+      },
+      "population": 8545,
+      "distanceKm": 47.641436152520946
+    },
+    {
+      "nom": "Sallagriffon",
+      "code": "06131",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06910"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9117,
+          43.8805
+        ]
+      },
+      "population": 47,
+      "distanceKm": 48.36934424174225
+    },
+    {
+      "nom": "Rougon",
+      "code": "04171",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04120"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3951,
+          43.7866
+        ]
+      },
+      "population": 115,
+      "distanceKm": 48.38527277035542
+    },
+    {
+      "nom": "Carros",
+      "code": "06033",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1798,
+          43.785
+        ]
+      },
+      "population": 13803,
+      "distanceKm": 48.528682414975826
+    },
+    {
+      "nom": "Colomars",
+      "code": "06046",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06670"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2212,
+          43.757
+        ]
+      },
+      "population": 3409,
+      "distanceKm": 48.58034796764862
+    },
+    {
+      "nom": "Sigale",
+      "code": "06135",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06910"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9652,
+          43.8742
+        ]
+      },
+      "population": 204,
+      "distanceKm": 48.78754963734526
+    },
+    {
+      "nom": "Aiguines",
+      "code": "83002",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83630"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3197,
+          43.7365
+        ]
+      },
+      "population": 274,
+      "distanceKm": 48.79048350506825
+    },
+    {
+      "nom": "Demandolx",
+      "code": "04069",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04120"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5768,
+          43.8685
+        ]
+      },
+      "population": 112,
+      "distanceKm": 48.89750935929032
+    },
+    {
+      "nom": "Collongues",
+      "code": "06045",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06910"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8642,
+          43.8934
+        ]
+      },
+      "population": 84,
+      "distanceKm": 49.131309503065346
+    },
+    {
+      "nom": "Amirat",
+      "code": "06002",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06910"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8108,
+          43.8973
+        ]
+      },
+      "population": 45,
+      "distanceKm": 49.19268407469623
+    },
+    {
+      "nom": "Carcès",
+      "code": "83032",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83570"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1752,
+          43.4738
+        ]
+      },
+      "population": 3540,
+      "distanceKm": 49.24089161912679
+    },
+    {
+      "nom": "Bouyon",
+      "code": "06022",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.125,
+          43.8272
+        ]
+      },
+      "population": 557,
+      "distanceKm": 49.59354976733109
+    },
+    {
+      "nom": "Les Ferres",
+      "code": "06061",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0966,
+          43.8424
+        ]
+      },
+      "population": 93,
+      "distanceKm": 49.820734982124684
+    },
+    {
+      "nom": "Castellane",
+      "code": "04039",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04120"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4871,
+          43.8485
+        ]
+      },
+      "population": 1472,
+      "distanceKm": 49.852442861044274
+    },
+    {
+      "nom": "Val-de-Chalvagne",
+      "code": "04043",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04320"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7745,
+          43.9036
+        ]
+      },
+      "population": 81,
+      "distanceKm": 49.85563556696082
+    },
+    {
+      "nom": "Aups",
+      "code": "83007",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83630"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2139,
+          43.6283
+        ]
+      },
+      "population": 2192,
+      "distanceKm": 49.87475976056734
+    },
+    {
+      "nom": "Roquestéron",
+      "code": "06106",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06910"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0232,
+          43.8696
+        ]
+      },
+      "population": 552,
+      "distanceKm": 49.900155609346015
+    },
+    {
+      "nom": "Le Broc",
+      "code": "06025",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1621,
+          43.8146
+        ]
+      },
+      "population": 1446,
+      "distanceKm": 50.18131507923876
+    },
+    {
+      "nom": "Besse-sur-Issole",
+      "code": "83018",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83890"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1839,
+          43.339
+        ]
+      },
+      "population": 3125,
+      "distanceKm": 50.242583583180846
+    },
+    {
+      "nom": "Carnoules",
+      "code": "83033",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83660"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1978,
+          43.2921
+        ]
+      },
+      "population": 4388,
+      "distanceKm": 50.797124528927704
+    },
+    {
+      "nom": "Falicon",
+      "code": "06060",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06950"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.266,
+          43.7533
+        ]
+      },
+      "population": 2185,
+      "distanceKm": 50.98238902472654
+    },
+    {
+      "nom": "La Rochette",
+      "code": "04170",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "06260"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.875,
+          43.9097
+        ]
+      },
+      "population": 74,
+      "distanceKm": 51.04499948044311
+    },
+    {
+      "nom": "Ubraye",
+      "code": "04224",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04240"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6862,
+          43.9092
+        ]
+      },
+      "population": 103,
+      "distanceKm": 51.09043159773572
+    },
+    {
+      "nom": "Cuébris",
+      "code": "06052",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06910"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9955,
+          43.889
+        ]
+      },
+      "population": 130,
+      "distanceKm": 51.11600443522467
+    },
+    {
+      "nom": "Saint-Jean-Cap-Ferrat",
+      "code": "06121",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06230"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3349,
+          43.6883
+        ]
+      },
+      "population": 1531,
+      "distanceKm": 51.334637363906616
+    },
+    {
+      "nom": "Vins-sur-Caramy",
+      "code": "83151",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1495,
+          43.432
+        ]
+      },
+      "population": 936,
+      "distanceKm": 51.35513546254968
+    },
+    {
+      "nom": "Aspremont",
+      "code": "06006",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06790"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2423,
+          43.7772
+        ]
+      },
+      "population": 2346,
+      "distanceKm": 51.35772885162744
+    },
+    {
+      "nom": "Castagniers",
+      "code": "06034",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06670"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2298,
+          43.79
+        ]
+      },
+      "population": 1666,
+      "distanceKm": 51.65412908399651
+    },
+    {
+      "nom": "Villefranche-sur-Mer",
+      "code": "06159",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06230"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3243,
+          43.7081
+        ]
+      },
+      "population": 5008,
+      "distanceKm": 51.755125266904805
+    },
+    {
+      "nom": "Saint-André-de-la-Roche",
+      "code": "06114",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06730"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2875,
+          43.7455
+        ]
+      },
+      "population": 5896,
+      "distanceKm": 51.76710945697635
+    },
+    {
+      "nom": "Saint-Pierre",
+      "code": "04194",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "06260"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.922,
+          43.9114
+        ]
+      },
+      "population": 99,
+      "distanceKm": 51.90218430717422
+    },
+    {
+      "nom": "Sillans-la-Cascade",
+      "code": "83128",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83690"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1549,
+          43.565
+        ]
+      },
+      "population": 787,
+      "distanceKm": 52.24186317967775
+    },
+    {
+      "nom": "Cotignac",
+      "code": "83046",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83570"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1436,
+          43.5246
+        ]
+      },
+      "population": 2197,
+      "distanceKm": 52.29724555809171
+    },
+    {
+      "nom": "Beaulieu-sur-Mer",
+      "code": "06011",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06310"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3324,
+          43.7081
+        ]
+      },
+      "population": 3874,
+      "distanceKm": 52.30414324947606
+    },
+    {
+      "nom": "Saint-Martin-du-Var",
+      "code": "06126",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06670"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2012,
+          43.8168
+        ]
+      },
+      "population": 3431,
+      "distanceKm": 52.33278694319451
+    },
+    {
+      "nom": "Saint-Antonin",
+      "code": "06115",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06260"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9739,
+          43.9085
+        ]
+      },
+      "population": 85,
+      "distanceKm": 52.637878955897826
+    },
+    {
+      "nom": "Gilette",
+      "code": "06066",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06830"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1602,
+          43.8436
+        ]
+      },
+      "population": 1627,
+      "distanceKm": 52.69272921739368
+    },
+    {
+      "nom": "La Penne",
+      "code": "06093",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06260"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9361,
+          43.9202
+        ]
+      },
+      "population": 254,
+      "distanceKm": 53.106764871011784
+    },
+    {
+      "nom": "Vergons",
+      "code": "04236",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.602,
+          43.9158
+        ]
+      },
+      "population": 118,
+      "distanceKm": 53.27325440776365
+    },
+    {
+      "nom": "Montfort-sur-Argens",
+      "code": "83083",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83570"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1252,
+          43.486
+        ]
+      },
+      "population": 1453,
+      "distanceKm": 53.33712469958988
+    },
+    {
+      "nom": "Saint-Blaise",
+      "code": "06117",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06670"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2283,
+          43.8132
+        ]
+      },
+      "population": 1397,
+      "distanceKm": 53.45740762856082
+    },
+    {
+      "nom": "La Palud-sur-Verdon",
+      "code": "04144",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04120"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.323,
+          43.801
+        ]
+      },
+      "population": 347,
+      "distanceKm": 53.470930969668316
+    },
+    {
+      "nom": "Pierrefeu",
+      "code": "06097",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06910"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0743,
+          43.8883
+        ]
+      },
+      "population": 337,
+      "distanceKm": 53.481880194807886
+    },
+    {
+      "nom": "Puget-Ville",
+      "code": "83100",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83390"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1646,
+          43.2809
+        ]
+      },
+      "population": 4610,
+      "distanceKm": 53.75307495007675
+    },
+    {
+      "nom": "Camps-la-Source",
+      "code": "83030",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1261,
+          43.3719
+        ]
+      },
+      "population": 1941,
+      "distanceKm": 54.00742999205161
+    },
+    {
+      "nom": "La Roquette-sur-Var",
+      "code": "06109",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06670"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2072,
+          43.8328
+        ]
+      },
+      "population": 921,
+      "distanceKm": 54.01112410039223
+    },
+    {
+      "nom": "Tourrette-Levens",
+      "code": "06147",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06690"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.275,
+          43.7882
+        ]
+      },
+      "population": 4624,
+      "distanceKm": 54.1037870383509
+    },
+    {
+      "nom": "Moissac-Bellevue",
+      "code": "83078",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83630"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1666,
+          43.6487
+        ]
+      },
+      "population": 306,
+      "distanceKm": 54.262949438771386
+    },
+    {
+      "nom": "Saint-Julien-du-Verdon",
+      "code": "04183",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5472,
+          43.9122
+        ]
+      },
+      "population": 179,
+      "distanceKm": 54.27872953429505
+    },
+    {
+      "nom": "Toudon",
+      "code": "06141",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06830"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1094,
+          43.8857
+        ]
+      },
+      "population": 355,
+      "distanceKm": 54.516185859791705
+    },
+    {
+      "nom": "La Londe-les-Maures",
+      "code": "83071",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83250"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2417,
+          43.1641
+        ]
+      },
+      "population": 10584,
+      "distanceKm": 54.584332690917336
+    },
+    {
+      "nom": "Ascros",
+      "code": "06005",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06260"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0159,
+          43.9171
+        ]
+      },
+      "population": 174,
+      "distanceKm": 54.608725496504725
+    },
+    {
+      "nom": "Pierrefeu-du-Var",
+      "code": "83091",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83390"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1798,
+          43.2351
+        ]
+      },
+      "population": 6084,
+      "distanceKm": 54.70802095721238
+    },
+    {
+      "nom": "La Trinité",
+      "code": "06149",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06340"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3413,
+          43.7415
+        ]
+      },
+      "population": 10602,
+      "distanceKm": 54.963171042320496
+    },
+    {
+      "nom": "Cantaron",
+      "code": "06031",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06340"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3147,
+          43.7694
+        ]
+      },
+      "population": 1268,
+      "distanceKm": 55.134357051093744
+    },
+    {
+      "nom": "Bonson",
+      "code": "06021",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06830"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1786,
+          43.8613
+        ]
+      },
+      "population": 740,
+      "distanceKm": 55.15140991338285
+    },
+    {
+      "nom": "Tourette-du-Château",
+      "code": "06145",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06830"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1365,
+          43.8812
+        ]
+      },
+      "population": 147,
+      "distanceKm": 55.163301713437896
+    },
+    {
+      "nom": "Sainte-Anastasie-sur-Issole",
+      "code": "83111",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83136"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1227,
+          43.3337
+        ]
+      },
+      "population": 2165,
+      "distanceKm": 55.17905700585019
+    },
+    {
+      "nom": "Bauduen",
+      "code": "83015",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83630"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2048,
+          43.7203
+        ]
+      },
+      "population": 308,
+      "distanceKm": 55.23062976233111
+    },
+    {
+      "nom": "Èze",
+      "code": "06059",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06360"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3566,
+          43.7299
+        ]
+      },
+      "population": 2144,
+      "distanceKm": 55.25275630733063
+    },
+    {
+      "nom": "Entrevaux",
+      "code": "04076",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04320"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8067,
+          43.9522
+        ]
+      },
+      "population": 769,
+      "distanceKm": 55.28087273625243
+    },
+    {
+      "nom": "Puget-Théniers",
+      "code": "06099",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06260"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9049,
+          43.9498
+        ]
+      },
+      "population": 1798,
+      "distanceKm": 55.827083900843256
+    },
+    {
+      "nom": "Drap",
+      "code": "06054",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06340"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3395,
+          43.7587
+        ]
+      },
+      "population": 5484,
+      "distanceKm": 55.97138862183716
+    },
+    {
+      "nom": "Fox-Amphoux",
+      "code": "83060",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83670"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1165,
+          43.5944
+        ]
+      },
+      "population": 504,
+      "distanceKm": 56.057474106485174
+    },
+    {
+      "nom": "Châteauneuf-Villevieille",
+      "code": "06039",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06390"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2951,
+          43.8007
+        ]
+      },
+      "population": 997,
+      "distanceKm": 56.2316846920146
+    },
+    {
+      "nom": "Saint-Benoît",
+      "code": "04174",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04240"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7282,
+          43.96
+        ]
+      },
+      "population": 166,
+      "distanceKm": 56.304259257034545
+    },
+    {
+      "nom": "Revest-les-Roches",
+      "code": "06100",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06830"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1693,
+          43.8823
+        ]
+      },
+      "population": 239,
+      "distanceKm": 56.66382892372002
+    },
+    {
+      "nom": "Levens",
+      "code": "06075",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06670"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2358,
+          43.8501
+        ]
+      },
+      "population": 5377,
+      "distanceKm": 56.95390750088099
+    },
+    {
+      "nom": "Touët-sur-Var",
+      "code": "06143",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06710"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0091,
+          43.9433
+        ]
+      },
+      "population": 748,
+      "distanceKm": 57.18069728301763
+    },
+    {
+      "nom": "Annot",
+      "code": "04008",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04240"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6631,
+          43.9631
+        ]
+      },
+      "population": 1009,
+      "distanceKm": 57.30589806300301
+    },
+    {
+      "nom": "Angles",
+      "code": "04007",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5531,
+          43.9442
+        ]
+      },
+      "population": 72,
+      "distanceKm": 57.46568713037895
+    },
+    {
+      "nom": "Blieux",
+      "code": "04030",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04330"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3671,
+          43.8772
+        ]
+      },
+      "population": 60,
+      "distanceKm": 57.70312262310939
+    },
+    {
+      "nom": "Brignoles",
+      "code": "83023",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0759,
+          43.3878
+        ]
+      },
+      "population": 17850,
+      "distanceKm": 57.742446535181884
+    },
+    {
+      "nom": "Forcalqueiret",
+      "code": "83059",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83136"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0884,
+          43.3357
+        ]
+      },
+      "population": 3389,
+      "distanceKm": 57.817464232574096
+    },
+    {
+      "nom": "Bendejun",
+      "code": "06014",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06390"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2841,
+          43.8309
+        ]
+      },
+      "population": 971,
+      "distanceKm": 57.952299410437604
+    },
+    {
+      "nom": "Cap-d'Ail",
+      "code": "06032",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06320"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.4008,
+          43.7256
+        ]
+      },
+      "population": 4482,
+      "distanceKm": 58.00495873473545
+    },
+    {
+      "nom": "Régusse",
+      "code": "83102",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83630"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.122,
+          43.663
+        ]
+      },
+      "population": 2380,
+      "distanceKm": 58.18720938537924
+    },
+    {
+      "nom": "Les Salles-sur-Verdon",
+      "code": "83122",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83630"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2042,
+          43.767
+        ]
+      },
+      "population": 236,
+      "distanceKm": 58.19134486023898
+    },
+    {
+      "nom": "Hyères",
+      "code": "83069",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83400"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2357,
+          43.1139
+        ]
+      },
+      "population": 55858,
+      "distanceKm": 58.451892778771615
+    },
+    {
+      "nom": "Malaussène",
+      "code": "06078",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06710"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1389,
+          43.9146
+        ]
+      },
+      "population": 326,
+      "distanceKm": 58.47268597172728
+    },
+    {
+      "nom": "Peillon",
+      "code": "06092",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3668,
+          43.7727
+        ]
+      },
+      "population": 1408,
+      "distanceKm": 58.659274880592754
+    },
+    {
+      "nom": "Pontevès",
+      "code": "83095",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83670"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0687,
+          43.5509
+        ]
+      },
+      "population": 784,
+      "distanceKm": 58.726192883783725
+    },
+    {
+      "nom": "Le Val",
+      "code": "83143",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83143"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0569,
+          43.4468
+        ]
+      },
+      "population": 4335,
+      "distanceKm": 58.76599472220605
+    },
+    {
+      "nom": "Rocbaron",
+      "code": "83106",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83136"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0869,
+          43.3062
+        ]
+      },
+      "population": 5660,
+      "distanceKm": 58.7883139567239
+    },
+    {
+      "nom": "La Turbie",
+      "code": "06150",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06320"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3973,
+          43.7462
+        ]
+      },
+      "population": 3045,
+      "distanceKm": 58.981282915799774
+    },
+    {
+      "nom": "Contes",
+      "code": "06048",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06390"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3263,
+          43.8133
+        ]
+      },
+      "population": 7897,
+      "distanceKm": 59.02346570166073
+    },
+    {
+      "nom": "Correns",
+      "code": "83045",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83570"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0543,
+          43.4884
+        ]
+      },
+      "population": 886,
+      "distanceKm": 59.062776053701576
+    },
+    {
+      "nom": "Blausasc",
+      "code": "06019",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.357,
+          43.7938
+        ]
+      },
+      "population": 1668,
+      "distanceKm": 59.48084878402646
+    },
+    {
+      "nom": "Baudinard-sur-Verdon",
+      "code": "83014",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83630"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1351,
+          43.714
+        ]
+      },
+      "population": 235,
+      "distanceKm": 59.715086466619184
+    },
+    {
+      "nom": "Braux",
+      "code": "04032",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04240"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6982,
+          43.9902
+        ]
+      },
+      "population": 139,
+      "distanceKm": 59.88397698381721
+    },
+    {
+      "nom": "Allons",
+      "code": "04005",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5929,
+          43.9769
+        ]
+      },
+      "population": 126,
+      "distanceKm": 60.01483740150107
+    },
+    {
+      "nom": "Villars-sur-Var",
+      "code": "06158",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06710"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.076,
+          43.9564
+        ]
+      },
+      "population": 780,
+      "distanceKm": 60.43670100851454
+    },
+    {
+      "nom": "Beausoleil",
+      "code": "06012",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06240"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.4227,
+          43.7471
+        ]
+      },
+      "population": 11936,
+      "distanceKm": 60.75496639954088
+    },
+    {
+      "nom": "Saint-Léger",
+      "code": "06124",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06260"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8189,
+          44.0014
+        ]
+      },
+      "population": 61,
+      "distanceKm": 60.785418616493075
+    },
+    {
+      "nom": "Artignosc-sur-Verdon",
+      "code": "83005",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83630"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1087,
+          43.6991
+        ]
+      },
+      "population": 311,
+      "distanceKm": 60.836813615497334
+    },
+    {
+      "nom": "Berre-les-Alpes",
+      "code": "06015",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06390"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3306,
+          43.8342
+        ]
+      },
+      "population": 1316,
+      "distanceKm": 60.85887298310239
+    },
+    {
+      "nom": "La Croix-sur-Roudoule",
+      "code": "06051",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06260"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.871,
+          44.0032
+        ]
+      },
+      "population": 96,
+      "distanceKm": 61.316224249387226
+    },
+    {
+      "nom": "Thiéry",
+      "code": "06139",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06710"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0365,
+          43.9759
+        ]
+      },
+      "population": 91,
+      "distanceKm": 61.320798588185355
+    },
+    {
+      "nom": "Garéoult",
+      "code": "83064",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83136"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0426,
+          43.3397
+        ]
+      },
+      "population": 5835,
+      "distanceKm": 61.32793620081152
+    },
+    {
+      "nom": "Sainte-Croix-du-Verdon",
+      "code": "04176",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04500"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1502,
+          43.762
+        ]
+      },
+      "population": 113,
+      "distanceKm": 61.42923477851524
+    },
+    {
+      "nom": "Saint-André-les-Alpes",
+      "code": "04173",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5043,
+          43.9711
+        ]
+      },
+      "population": 1029,
+      "distanceKm": 61.62607149052572
+    },
+    {
+      "nom": "Moustiers-Sainte-Marie",
+      "code": "04135",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04360"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2289,
+          43.837
+        ]
+      },
+      "population": 683,
+      "distanceKm": 61.66102893996325
+    },
+    {
+      "nom": "Rigaud",
+      "code": "06101",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06260"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.976,
+          43.9942
+        ]
+      },
+      "population": 165,
+      "distanceKm": 61.86133160036047
+    },
+    {
+      "nom": "Tournefort",
+      "code": "06146",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1596,
+          43.942
+        ]
+      },
+      "population": 147,
+      "distanceKm": 61.94096211542551
+    },
+    {
+      "nom": "Senez",
+      "code": "04204",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04270",
+        "04330"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3645,
+          43.9229
+        ]
+      },
+      "population": 154,
+      "distanceKm": 62.01197157099257
+    },
+    {
+      "nom": "Sausses",
+      "code": "04202",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04320"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7861,
+          44.013
+        ]
+      },
+      "population": 131,
+      "distanceKm": 62.01358420327645
+    },
+    {
+      "nom": "Coaraze",
+      "code": "06043",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06390"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3014,
+          43.8693
+        ]
+      },
+      "population": 827,
+      "distanceKm": 62.016519045604056
+    },
+    {
+      "nom": "Auvare",
+      "code": "06008",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06260"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9133,
+          44.0062
+        ]
+      },
+      "population": 52,
+      "distanceKm": 62.12137389019097
+    },
+    {
+      "nom": "Moriez",
+      "code": "04133",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.462,
+          43.963
+        ]
+      },
+      "population": 238,
+      "distanceKm": 62.13055261905825
+    },
+    {
+      "nom": "Massoins",
+      "code": "06082",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06710"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1305,
+          43.9552
+        ]
+      },
+      "population": 138,
+      "distanceKm": 62.14525556429152
+    },
+    {
+      "nom": "Montmeyan",
+      "code": "83084",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83670"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0652,
+          43.6574
+        ]
+      },
+      "population": 596,
+      "distanceKm": 62.18932706325312
+    },
+    {
+      "nom": "Puget-Rostang",
+      "code": "06098",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06260"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9333,
+          44.0056
+        ]
+      },
+      "population": 116,
+      "distanceKm": 62.34310122422414
+    },
+    {
+      "nom": "L'Escarène",
+      "code": "06057",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3665,
+          43.8303
+        ]
+      },
+      "population": 2585,
+      "distanceKm": 62.686975296759336
+    },
+    {
+      "nom": "Cuers",
+      "code": "83049",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83390"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0654,
+          43.2429
+        ]
+      },
+      "population": 13271,
+      "distanceKm": 62.78170624415124
+    },
+    {
+      "nom": "Châteauvert",
+      "code": "83039",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83670"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0088,
+          43.4992
+        ]
+      },
+      "population": 141,
+      "distanceKm": 62.803996697569595
+    },
+    {
+      "nom": "Duranus",
+      "code": "06055",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06670"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2796,
+          43.8954
+        ]
+      },
+      "population": 151,
+      "distanceKm": 63.07388995339747
+    },
+    {
+      "nom": "Barrême",
+      "code": "04022",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04330"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.386,
+          43.9467
+        ]
+      },
+      "population": 413,
+      "distanceKm": 63.3516478975364
+    },
+    {
+      "nom": "Le Fugeret",
+      "code": "04090",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04240"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6627,
+          44.0183
+        ]
+      },
+      "population": 196,
+      "distanceKm": 63.36671415483979
+    },
+    {
+      "nom": "Peille",
+      "code": "06091",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.4088,
+          43.8043
+        ]
+      },
+      "population": 2123,
+      "distanceKm": 63.46832379209486
+    },
+    {
+      "nom": "Tavernes",
+      "code": "83135",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83670"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0232,
+          43.6009
+        ]
+      },
+      "population": 1492,
+      "distanceKm": 63.498928379268555
+    },
+    {
+      "nom": "Majastres",
+      "code": "04107",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04270"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2773,
+          43.8937
+        ]
+      },
+      "population": 5,
+      "distanceKm": 63.57851130431926
+    },
+    {
+      "nom": "La Celle",
+      "code": "83037",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0016,
+          43.3843
+        ]
+      },
+      "population": 1659,
+      "distanceKm": 63.74576976513531
+    },
+    {
+      "nom": "Lieuche",
+      "code": "06076",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06260"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0361,
+          44.0001
+        ]
+      },
+      "population": 50,
+      "distanceKm": 63.855782898410396
+    },
+    {
+      "nom": "Néoules",
+      "code": "83088",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83136"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0267,
+          43.2912
+        ]
+      },
+      "population": 2976,
+      "distanceKm": 63.9340191680899
+    },
+    {
+      "nom": "Roquebrune-Cap-Martin",
+      "code": "06104",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06190"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.4576,
+          43.7638
+        ]
+      },
+      "population": 12037,
+      "distanceKm": 64.11623875447137
+    },
+    {
+      "nom": "La Crau",
+      "code": "83047",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83260"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0923,
+          43.1706
+        ]
+      },
+      "population": 19556,
+      "distanceKm": 64.35313955461105
+    },
+    {
+      "nom": "Saint-Laurent-du-Verdon",
+      "code": "04186",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04500"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0702,
+          43.721
+        ]
+      },
+      "population": 82,
+      "distanceKm": 64.69392126279833
+    },
+    {
+      "nom": "Bairols",
+      "code": "06009",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1174,
+          43.9856
+        ]
+      },
+      "population": 105,
+      "distanceKm": 64.74165790967872
+    },
+    {
+      "nom": "Gorbio",
+      "code": "06067",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06500"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.4476,
+          43.787
+        ]
+      },
+      "population": 1609,
+      "distanceKm": 64.86030726282641
+    },
+    {
+      "nom": "Roumoules",
+      "code": "04172",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04500"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1526,
+          43.8196
+        ]
+      },
+      "population": 725,
+      "distanceKm": 65.03252560890827
+    },
+    {
+      "nom": "Touët-de-l'Escarène",
+      "code": "06142",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3799,
+          43.8516
+        ]
+      },
+      "population": 300,
+      "distanceKm": 65.06974927718336
+    },
+    {
+      "nom": "Montagnac-Montpezat",
+      "code": "04124",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04500"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0944,
+          43.7631
+        ]
+      },
+      "population": 401,
+      "distanceKm": 65.27719219913295
+    },
+    {
+      "nom": "Daluis",
+      "code": "06053",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06470"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8045,
+          44.0426
+        ]
+      },
+      "population": 147,
+      "distanceKm": 65.32403864843837
+    },
+    {
+      "nom": "Utelle",
+      "code": "06151",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06450"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2458,
+          43.9392
+        ]
+      },
+      "population": 805,
+      "distanceKm": 65.33573860504794
+    },
+    {
+      "nom": "Solliès-Pont",
+      "code": "83130",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83210"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0625,
+          43.1895
+        ]
+      },
+      "population": 12521,
+      "distanceKm": 65.47980919136377
+    },
+    {
+      "nom": "La Tour",
+      "code": "06144",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.196,
+          43.9645
+        ]
+      },
+      "population": 540,
+      "distanceKm": 65.5608802819285
+    },
+    {
+      "nom": "Castellet-lès-Sausses",
+      "code": "04042",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04320"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7436,
+          44.0442
+        ]
+      },
+      "population": 143,
+      "distanceKm": 65.56634937308776
+    },
+    {
+      "nom": "Saint-Lions",
+      "code": "04187",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04330"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4045,
+          43.978
+        ]
+      },
+      "population": 38,
+      "distanceKm": 65.66779239679006
+    },
+    {
+      "nom": "La Mure-Argens",
+      "code": "04136",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5295,
+          44.0186
+        ]
+      },
+      "population": 345,
+      "distanceKm": 65.90888254374195
+    },
+    {
+      "nom": "Barjols",
+      "code": "83012",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83670"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.973,
+          43.5484
+        ]
+      },
+      "population": 2984,
+      "distanceKm": 66.28925743179325
+    },
+    {
+      "nom": "Méailles",
+      "code": "04115",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04240"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6475,
+          44.0432
+        ]
+      },
+      "population": 124,
+      "distanceKm": 66.29531594743885
+    },
+    {
+      "nom": "La Roquebrussanne",
+      "code": "83108",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83136"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9787,
+          43.3384
+        ]
+      },
+      "population": 2817,
+      "distanceKm": 66.41363920064364
+    },
+    {
+      "nom": "Sainte-Agnès",
+      "code": "06113",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06500"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.4605,
+          43.8046
+        ]
+      },
+      "population": 1380,
+      "distanceKm": 66.8286089739164
+    },
+    {
+      "nom": "Saint-Jacques",
+      "code": "04180",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04330"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.369,
+          43.9759
+        ]
+      },
+      "population": 67,
+      "distanceKm": 66.84119641255919
+    },
+    {
+      "nom": "Bras",
+      "code": "83021",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83149"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9558,
+          43.4723
+        ]
+      },
+      "population": 2637,
+      "distanceKm": 66.93203146352961
+    },
+    {
+      "nom": "Pierlas",
+      "code": "06096",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06260"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0177,
+          44.035
+        ]
+      },
+      "population": 98,
+      "distanceKm": 67.11983814936376
+    },
+    {
+      "nom": "Lucéram",
+      "code": "06077",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3506,
+          43.8997
+        ]
+      },
+      "population": 1234,
+      "distanceKm": 67.17314922240811
+    },
+    {
+      "nom": "Quinson",
+      "code": "04158",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04500"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0236,
+          43.7048
+        ]
+      },
+      "population": 368,
+      "distanceKm": 67.29948148807047
+    },
+    {
+      "nom": "Belgentier",
+      "code": "83017",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83210"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9972,
+          43.2416
+        ]
+      },
+      "population": 2373,
+      "distanceKm": 67.9738873873954
+    },
+    {
+      "nom": "Saint-Jurs",
+      "code": "04184",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04410"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1987,
+          43.8972
+        ]
+      },
+      "population": 140,
+      "distanceKm": 68.08933165413684
+    },
+    {
+      "nom": "La Farlède",
+      "code": "83054",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83210"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0414,
+          43.164
+        ]
+      },
+      "population": 10014,
+      "distanceKm": 68.31650128959612
+    },
+    {
+      "nom": "Méounes-lès-Montrieux",
+      "code": "83077",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83136"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.979,
+          43.2699
+        ]
+      },
+      "population": 2277,
+      "distanceKm": 68.32593498277431
+    },
+    {
+      "nom": "Brue-Auriac",
+      "code": "83025",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83119"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9402,
+          43.5259
+        ]
+      },
+      "population": 1463,
+      "distanceKm": 68.58486231455561
+    },
+    {
+      "nom": "Ilonse",
+      "code": "06072",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0901,
+          44.0319
+        ]
+      },
+      "population": 132,
+      "distanceKm": 68.64558302895738
+    },
+    {
+      "nom": "Solliès-Ville",
+      "code": "83132",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83210"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0232,
+          43.1804
+        ]
+      },
+      "population": 2504,
+      "distanceKm": 68.77957152007171
+    },
+    {
+      "nom": "Clans",
+      "code": "06042",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1827,
+          44.003
+        ]
+      },
+      "population": 703,
+      "distanceKm": 68.78344169408481
+    },
+    {
+      "nom": "Menton",
+      "code": "06083",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06500"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.498,
+          43.7961
+        ]
+      },
+      "population": 30604,
+      "distanceKm": 68.78502195934654
+    },
+    {
+      "nom": "Castillon",
+      "code": "06036",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06500"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.4627,
+          43.8371
+        ]
+      },
+      "population": 425,
+      "distanceKm": 69.11962381498756
+    },
+    {
+      "nom": "Tourves",
+      "code": "83140",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9281,
+          43.4108
+        ]
+      },
+      "population": 5207,
+      "distanceKm": 69.35277178414576
+    },
+    {
+      "nom": "Varages",
+      "code": "83145",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83670"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9435,
+          43.5924
+        ]
+      },
+      "population": 1177,
+      "distanceKm": 69.52249712603802
+    },
+    {
+      "nom": "Chaudon-Norante",
+      "code": "04055",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04330"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3208,
+          43.9884
+        ]
+      },
+      "population": 175,
+      "distanceKm": 70.03008359445002
+    },
+    {
+      "nom": "Carqueiranne",
+      "code": "83034",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83320"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0714,
+          43.0975
+        ]
+      },
+      "population": 9408,
+      "distanceKm": 70.13110914347729
+    },
+    {
+      "nom": "Sauze",
+      "code": "06133",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06470"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7987,
+          44.0862
+        ]
+      },
+      "population": 67,
+      "distanceKm": 70.1618536382125
+    },
+    {
+      "nom": "Solliès-Toucas",
+      "code": "83131",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83210"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9836,
+          43.2097
+        ]
+      },
+      "population": 6269,
+      "distanceKm": 70.32129245802987
+    },
+    {
+      "nom": "Puimoisson",
+      "code": "04157",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04410"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1216,
+          43.8687
+        ]
+      },
+      "population": 694,
+      "distanceKm": 70.42075166091035
+    },
+    {
+      "nom": "Riez",
+      "code": "04166",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04500"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0849,
+          43.8358
+        ]
+      },
+      "population": 1610,
+      "distanceKm": 70.43846362918299
+    },
+    {
+      "nom": "Castellar",
+      "code": "06035",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06500"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.4989,
+          43.8227
+        ]
+      },
+      "population": 996,
+      "distanceKm": 70.50641476892768
+    },
+    {
+      "nom": "Clumanc",
+      "code": "04059",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04330"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3783,
+          44.022
+        ]
+      },
+      "population": 222,
+      "distanceKm": 70.97380780626538
+    },
+    {
+      "nom": "Esparron-de-Verdon",
+      "code": "04081",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04800"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9948,
+          43.74
+        ]
+      },
+      "population": 379,
+      "distanceKm": 71.05776778636398
+    },
+    {
+      "nom": "Marie",
+      "code": "06080",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1668,
+          44.0319
+        ]
+      },
+      "population": 109,
+      "distanceKm": 71.08017613500087
+    },
+    {
+      "nom": "Lambruisse",
+      "code": "04099",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4538,
+          44.0484
+        ]
+      },
+      "population": 92,
+      "distanceKm": 71.1068044800431
+    },
+    {
+      "nom": "Thorame-Haute",
+      "code": "04219",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6152,
+          44.083
+        ]
+      },
+      "population": 247,
+      "distanceKm": 71.11327761798869
+    },
+    {
+      "nom": "Allemagne-en-Provence",
+      "code": "04004",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04500"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0257,
+          43.7921
+        ]
+      },
+      "population": 544,
+      "distanceKm": 71.66534988801374
+    },
+    {
+      "nom": "La Verdière",
+      "code": "83146",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83560"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9374,
+          43.6529
+        ]
+      },
+      "population": 1668,
+      "distanceKm": 71.73575713848142
+    },
+    {
+      "nom": "Sospel",
+      "code": "06136",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06380"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.4493,
+          43.8872
+        ]
+      },
+      "population": 3791,
+      "distanceKm": 71.85207163193904
+    },
+    {
+      "nom": "Lantosque",
+      "code": "06074",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06450"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3121,
+          43.9787
+        ]
+      },
+      "population": 1198,
+      "distanceKm": 71.99312597704136
+    },
+    {
+      "nom": "La Garde",
+      "code": "83062",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83130"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0162,
+          43.129
+        ]
+      },
+      "population": 26476,
+      "distanceKm": 72.0143894612599
+    },
+    {
+      "nom": "Guillaumes",
+      "code": "06071",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06470"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8673,
+          44.1007
+        ]
+      },
+      "population": 587,
+      "distanceKm": 72.07030555802159
+    },
+    {
+      "nom": "Estoublon",
+      "code": "04084",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04270"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2004,
+          43.9487
+        ]
+      },
+      "population": 469,
+      "distanceKm": 72.22843550095413
+    },
+    {
+      "nom": "Beynes",
+      "code": "04028",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04270"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2422,
+          43.9802
+        ]
+      },
+      "population": 120,
+      "distanceKm": 72.85691948640711
+    },
+    {
+      "nom": "La Valette-du-Var",
+      "code": "83144",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83160"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9893,
+          43.1484
+        ]
+      },
+      "population": 23719,
+      "distanceKm": 72.85925636851093
+    },
+    {
+      "nom": "Mazaugues",
+      "code": "83076",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83136"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8899,
+          43.3435
+        ]
+      },
+      "population": 901,
+      "distanceKm": 73.36164681070161
+    },
+    {
+      "nom": "Le Pradet",
+      "code": "83098",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83220"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0214,
+          43.0984
+        ]
+      },
+      "population": 10933,
+      "distanceKm": 73.44583669957503
+    },
+    {
+      "nom": "Seillons-Source-d'Argens",
+      "code": "83125",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83470"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8775,
+          43.5156
+        ]
+      },
+      "population": 2818,
+      "distanceKm": 73.50477244867967
+    },
+    {
+      "nom": "Saint-Martin-de-Pallières",
+      "code": "83114",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83560"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8869,
+          43.577
+        ]
+      },
+      "population": 284,
+      "distanceKm": 73.65687596414577
+    },
+    {
+      "nom": "Le Revest-les-Eaux",
+      "code": "83103",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83200"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9453,
+          43.1878
+        ]
+      },
+      "population": 4074,
+      "distanceKm": 74.1400669248674
+    },
+    {
+      "nom": "Bras-d'Asse",
+      "code": "04031",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04270"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1278,
+          43.9284
+        ]
+      },
+      "population": 571,
+      "distanceKm": 74.54997154864411
+    },
+    {
+      "nom": "Saint-Maximin-la-Sainte-Baume",
+      "code": "83116",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83470"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8603,
+          43.4488
+        ]
+      },
+      "population": 17896,
+      "distanceKm": 74.63068880082562
+    },
+    {
+      "nom": "Venanson",
+      "code": "06156",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06450"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2386,
+          44.0412
+        ]
+      },
+      "population": 195,
+      "distanceKm": 74.65322525313506
+    },
+    {
+      "nom": "Moulinet",
+      "code": "06086",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06380"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.4128,
+          43.9503
+        ]
+      },
+      "population": 268,
+      "distanceKm": 74.68611776586089
+    },
+    {
+      "nom": "Villeneuve-d'Entraunes",
+      "code": "06160",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06470"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.774,
+          44.1301
+        ]
+      },
+      "population": 82,
+      "distanceKm": 75.03944724620553
+    },
+    {
+      "nom": "Beuil",
+      "code": "06016",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06470"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9693,
+          44.1176
+        ]
+      },
+      "population": 483,
+      "distanceKm": 75.11895860846585
+    },
+    {
+      "nom": "Saint-Julien",
+      "code": "83113",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83560"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9143,
+          43.7045
+        ]
+      },
+      "population": 2453,
+      "distanceKm": 75.39598493609063
+    },
+    {
+      "nom": "Roquebillière",
+      "code": "06103",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06450"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2885,
+          44.0282
+        ]
+      },
+      "population": 1818,
+      "distanceKm": 75.46834157648946
+    },
+    {
+      "nom": "Roubion",
+      "code": "06110",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0233,
+          44.1121
+        ]
+      },
+      "population": 112,
+      "distanceKm": 75.50082766234686
+    },
+    {
+      "nom": "Saint-Martin-de-Brômes",
+      "code": "04189",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04800"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9622,
+          43.782
+        ]
+      },
+      "population": 625,
+      "distanceKm": 75.52834445176182
+    },
+    {
+      "nom": "Thorame-Basse",
+      "code": "04218",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4854,
+          44.1019
+        ]
+      },
+      "population": 206,
+      "distanceKm": 75.81027058710517
+    },
+    {
+      "nom": "Rougiers",
+      "code": "83110",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8505,
+          43.3869
+        ]
+      },
+      "population": 1697,
+      "distanceKm": 75.83916705324008
+    },
+    {
+      "nom": "Péone",
+      "code": "06094",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06470"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.925,
+          44.1333
+        ]
+      },
+      "population": 1094,
+      "distanceKm": 76.22543003276945
+    },
+    {
+      "nom": "La Bollène-Vésubie",
+      "code": "06020",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06450"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3749,
+          43.9945
+        ]
+      },
+      "population": 662,
+      "distanceKm": 76.44099930976164
+    },
+    {
+      "nom": "Roure",
+      "code": "06111",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0603,
+          44.1139
+        ]
+      },
+      "population": 116,
+      "distanceKm": 76.49962770483364
+    },
+    {
+      "nom": "Esparron-de-Pallières",
+      "code": "83052",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83560"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.851,
+          43.5881
+        ]
+      },
+      "population": 377,
+      "distanceKm": 76.72538684884901
+    },
+    {
+      "nom": "Tartonne",
+      "code": "04214",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04330"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3798,
+          44.0803
+        ]
+      },
+      "population": 127,
+      "distanceKm": 76.72948586153748
+    },
+    {
+      "nom": "Saint-Martin-d'Entraunes",
+      "code": "06125",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06470"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7492,
+          44.1453
+        ]
+      },
+      "population": 138,
+      "distanceKm": 76.77778162290424
+    },
+    {
+      "nom": "Entrages",
+      "code": "04074",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04000",
+        "04270"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2732,
+          44.0398
+        ]
+      },
+      "population": 100,
+      "distanceKm": 76.89541290486167
+    },
+    {
+      "nom": "Rimplas",
+      "code": "06102",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1449,
+          44.0997
+        ]
+      },
+      "population": 156,
+      "distanceKm": 77.26662089306564
+    },
+    {
+      "nom": "Mézel",
+      "code": "04121",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04270"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1799,
+          43.9979
+        ]
+      },
+      "population": 611,
+      "distanceKm": 77.47753039054304
+    },
+    {
+      "nom": "Toulon",
+      "code": "83137",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83000",
+        "83100",
+        "83200"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9334,
+          43.1364
+        ]
+      },
+      "population": 179116,
+      "distanceKm": 77.49257717745839
+    },
+    {
+      "nom": "Brunet",
+      "code": "04035",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04210"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0256,
+          43.8854
+        ]
+      },
+      "population": 299,
+      "distanceKm": 77.56143099342351
+    },
+    {
+      "nom": "Châteauredon",
+      "code": "04054",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04270"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2239,
+          44.0264
+        ]
+      },
+      "population": 76,
+      "distanceKm": 77.86558925229073
+    },
+    {
+      "nom": "Beauvezer",
+      "code": "04025",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04370"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6051,
+          44.1454
+        ]
+      },
+      "population": 384,
+      "distanceKm": 78.0791562694307
+    },
+    {
+      "nom": "Signes",
+      "code": "83127",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83870"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8498,
+          43.2759
+        ]
+      },
+      "population": 3126,
+      "distanceKm": 78.17061260165453
+    },
+    {
+      "nom": "Châteauneuf-d'Entraunes",
+      "code": "06040",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06470"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8405,
+          44.1584
+        ]
+      },
+      "population": 62,
+      "distanceKm": 78.30892249515144
+    },
+    {
+      "nom": "Saint-Sauveur-sur-Tinée",
+      "code": "06129",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1226,
+          44.1163
+        ]
+      },
+      "population": 290,
+      "distanceKm": 78.34246251529193
+    },
+    {
+      "nom": "Ollières",
+      "code": "83089",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83470"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8141,
+          43.5074
+        ]
+      },
+      "population": 636,
+      "distanceKm": 78.53248032176243
+    },
+    {
+      "nom": "Saint-Julien-d'Asse",
+      "code": "04182",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04270"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.071,
+          43.9386
+        ]
+      },
+      "population": 232,
+      "distanceKm": 78.61972747843097
+    },
+    {
+      "nom": "Breil-sur-Roya",
+      "code": "06023",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06540"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.4996,
+          43.9379
+        ]
+      },
+      "population": 2377,
+      "distanceKm": 78.62552714592695
+    },
+    {
+      "nom": "Colmars",
+      "code": "04061",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04370"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6585,
+          44.1602
+        ]
+      },
+      "population": 583,
+      "distanceKm": 79.0339163215932
+    },
+    {
+      "nom": "Saint-Jeannet",
+      "code": "04181",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04270"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1119,
+          43.9778
+        ]
+      },
+      "population": 50,
+      "distanceKm": 79.37299370658691
+    },
+    {
+      "nom": "Ginasservis",
+      "code": "83066",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83560"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8393,
+          43.6566
+        ]
+      },
+      "population": 2075,
+      "distanceKm": 79.41084739989468
+    },
+    {
+      "nom": "Évenos",
+      "code": "83053",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83330"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8702,
+          43.1876
+        ]
+      },
+      "population": 2406,
+      "distanceKm": 79.75056286166077
+    },
+    {
+      "nom": "Valensole",
+      "code": "04230",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04210"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9392,
+          43.8386
+        ]
+      },
+      "population": 3137,
+      "distanceKm": 80.28482147239315
+    },
+    {
+      "nom": "Pourcieux",
+      "code": "83096",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83470"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7894,
+          43.4626
+        ]
+      },
+      "population": 1552,
+      "distanceKm": 80.34522255918513
+    },
+    {
+      "nom": "Valdeblore",
+      "code": "06153",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1949,
+          44.1152
+        ]
+      },
+      "population": 835,
+      "distanceKm": 80.42409081044346
+    },
+    {
+      "nom": "Artigues",
+      "code": "83006",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83560"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8,
+          43.5802
+        ]
+      },
+      "population": 282,
+      "distanceKm": 80.61354229194428
+    },
+    {
+      "nom": "Entrevennes",
+      "code": "04077",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04700"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0366,
+          43.9393
+        ]
+      },
+      "population": 163,
+      "distanceKm": 80.71205450444623
+    },
+    {
+      "nom": "Nans-les-Pins",
+      "code": "83087",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83860"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7874,
+          43.3808
+        ]
+      },
+      "population": 5215,
+      "distanceKm": 80.98178132763196
+    },
+    {
+      "nom": "Saint-Mandrier-sur-Mer",
+      "code": "83153",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83430"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9272,
+          43.0762
+        ]
+      },
+      "population": 6000,
+      "distanceKm": 81.23294816044779
+    },
+    {
+      "nom": "Le Chaffaut-Saint-Jurson",
+      "code": "04046",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1459,
+          44.025
+        ]
+      },
+      "population": 693,
+      "distanceKm": 81.53107615533546
+    },
+    {
+      "nom": "Belvédère",
+      "code": "06013",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06450"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3612,
+          44.0615
+        ]
+      },
+      "population": 601,
+      "distanceKm": 81.7709205642891
+    },
+    {
+      "nom": "Archail",
+      "code": "04009",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3309,
+          44.115
+        ]
+      },
+      "population": 14,
+      "distanceKm": 81.90625693178143
+    },
+    {
+      "nom": "Gréoux-les-Bains",
+      "code": "04094",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04800"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8597,
+          43.7628
+        ]
+      },
+      "population": 3084,
+      "distanceKm": 81.95467064761188
+    },
+    {
+      "nom": "Draix",
+      "code": "04072",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.375,
+          44.1331
+        ]
+      },
+      "population": 114,
+      "distanceKm": 82.23250565347453
+    },
+    {
+      "nom": "Saint-Martin-Vésubie",
+      "code": "06127",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06450"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.307,
+          44.0944
+        ]
+      },
+      "population": 1337,
+      "distanceKm": 82.51082647672504
+    },
+    {
+      "nom": "Le Beausset",
+      "code": "83016",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83330"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8239,
+          43.205
+        ]
+      },
+      "population": 10219,
+      "distanceKm": 82.55445539094934
+    },
+    {
+      "nom": "Le Castellet",
+      "code": "04041",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04700"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9798,
+          43.9218
+        ]
+      },
+      "population": 296,
+      "distanceKm": 82.9468074129507
+    },
+    {
+      "nom": "Digne-les-Bains",
+      "code": "04070",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04000"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2495,
+          44.0954
+        ]
+      },
+      "population": 17979,
+      "distanceKm": 83.1451888512725
+    },
+    {
+      "nom": "Ollioules",
+      "code": "83090",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83190"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8515,
+          43.1385
+        ]
+      },
+      "population": 14568,
+      "distanceKm": 83.34099088824945
+    },
+    {
+      "nom": "Villars-Colmars",
+      "code": "04240",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04370"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5713,
+          44.1952
+        ]
+      },
+      "population": 257,
+      "distanceKm": 84.03701643719414
+    },
+    {
+      "nom": "Pourrières",
+      "code": "83097",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83910"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7432,
+          43.487
+        ]
+      },
+      "population": 5642,
+      "distanceKm": 84.12689644960605
+    },
+    {
+      "nom": "La Seyne-sur-Mer",
+      "code": "83126",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83500"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8789,
+          43.0837
+        ]
+      },
+      "population": 63732,
+      "distanceKm": 84.18394612577323
+    },
+    {
+      "nom": "Mallemoisson",
+      "code": "04110",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1201,
+          44.0432
+        ]
+      },
+      "population": 957,
+      "distanceKm": 84.40376842823848
+    },
+    {
+      "nom": "Puimichel",
+      "code": "04156",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04700"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0245,
+          43.9803
+        ]
+      },
+      "population": 246,
+      "distanceKm": 84.50641708515145
+    },
+    {
+      "nom": "Vinon-sur-Verdon",
+      "code": "83150",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83560"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8017,
+          43.7214
+        ]
+      },
+      "population": 4464,
+      "distanceKm": 84.52620332719366
+    },
+    {
+      "nom": "Plan-d'Aups-Sainte-Baume",
+      "code": "83093",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83640"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7472,
+          43.3336
+        ]
+      },
+      "population": 2527,
+      "distanceKm": 84.92151617735821
+    },
+    {
+      "nom": "Riboux",
+      "code": "83105",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "13780"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.753,
+          43.3063
+        ]
+      },
+      "population": 51,
+      "distanceKm": 85.01651641962385
+    },
+    {
+      "nom": "Marcoux",
+      "code": "04113",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2818,
+          44.1287
+        ]
+      },
+      "population": 466,
+      "distanceKm": 85.06959294231952
+    },
+    {
+      "nom": "Aiglun",
+      "code": "04001",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1413,
+          44.0632
+        ]
+      },
+      "population": 1399,
+      "distanceKm": 85.08743766472833
+    },
+    {
+      "nom": "Isola",
+      "code": "06073",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0835,
+          44.1903
+        ]
+      },
+      "population": 642,
+      "distanceKm": 85.16890119296941
+    },
+    {
+      "nom": "Entraunes",
+      "code": "06056",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06470"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.763,
+          44.2215
+        ]
+      },
+      "population": 124,
+      "distanceKm": 85.21560887033306
+    },
+    {
+      "nom": "Saorge",
+      "code": "06132",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06540"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.5403,
+          43.9935
+        ]
+      },
+      "population": 430,
+      "distanceKm": 85.24699710770984
+    },
+    {
+      "nom": "Oraison",
+      "code": "04143",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04700"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9232,
+          43.9116
+        ]
+      },
+      "population": 6155,
+      "distanceKm": 85.87455238091002
+    },
+    {
+      "nom": "Rians",
+      "code": "83104",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83560"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.734,
+          43.6026
+        ]
+      },
+      "population": 4223,
+      "distanceKm": 86.28306332124282
+    },
+    {
+      "nom": "Trets",
+      "code": "13110",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13530"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7137,
+          43.4452
+        ]
+      },
+      "population": 10946,
+      "distanceKm": 86.47070112104198
+    },
+    {
+      "nom": "Saint-Zacharie",
+      "code": "83120",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83640"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7164,
+          43.3749
+        ]
+      },
+      "population": 5879,
+      "distanceKm": 86.75739104217942
+    },
+    {
+      "nom": "Le Castellet",
+      "code": "83035",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83330"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7561,
+          43.2148
+        ]
+      },
+      "population": 6040,
+      "distanceKm": 87.39080629585082
+    },
+    {
+      "nom": "Saint-Paul-lès-Durance",
+      "code": "13099",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13115"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.748,
+          43.6869
+        ]
+      },
+      "population": 885,
+      "distanceKm": 87.40687946648237
+    },
+    {
+      "nom": "Sanary-sur-Mer",
+      "code": "83123",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83110"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7951,
+          43.1374
+        ]
+      },
+      "population": 18538,
+      "distanceKm": 87.5487582789863
+    },
+    {
+      "nom": "Malijai",
+      "code": "04108",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04350",
+        "04510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.052,
+          44.0392
+        ]
+      },
+      "population": 2020,
+      "distanceKm": 87.63722112718274
+    },
+    {
+      "nom": "Mirabeau",
+      "code": "04122",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0826,
+          44.0608
+        ]
+      },
+      "population": 522,
+      "distanceKm": 87.82630400645122
+    },
+    {
+      "nom": "Champtercier",
+      "code": "04047",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04660"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.145,
+          44.0977
+        ]
+      },
+      "population": 750,
+      "distanceKm": 87.98326748231436
+    },
+    {
+      "nom": "Fontan",
+      "code": "06062",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06540"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.5527,
+          44.0213
+        ]
+      },
+      "population": 307,
+      "distanceKm": 88.12941097827024
+    },
+    {
+      "nom": "Prads-Haute-Bléone",
+      "code": "04155",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4598,
+          44.2135
+        ]
+      },
+      "population": 172,
+      "distanceKm": 88.24608895730665
+    },
+    {
+      "nom": "Le Brusquet",
+      "code": "04036",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3036,
+          44.1725
+        ]
+      },
+      "population": 965,
+      "distanceKm": 88.60360013829103
+    },
+    {
+      "nom": "Les Mées",
+      "code": "04116",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04190"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9679,
+          43.9956
+        ]
+      },
+      "population": 4099,
+      "distanceKm": 88.98484711594614
+    },
+    {
+      "nom": "Cuges-les-Pins",
+      "code": "13030",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13780"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7099,
+          43.2822
+        ]
+      },
+      "population": 6236,
+      "distanceKm": 88.99330688229084
+    },
+    {
+      "nom": "Villeneuve",
+      "code": "04242",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04180"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8509,
+          43.8848
+        ]
+      },
+      "population": 4360,
+      "distanceKm": 89.01022648141193
+    },
+    {
+      "nom": "Six-Fours-les-Plages",
+      "code": "83129",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83140"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8079,
+          43.0843
+        ]
+      },
+      "population": 37109,
+      "distanceKm": 89.20567560888358
+    },
+    {
+      "nom": "Sainte-Tulle",
+      "code": "04197",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04220"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7662,
+          43.7822
+        ]
+      },
+      "population": 3558,
+      "distanceKm": 89.69157324674597
+    },
+    {
+      "nom": "La Brillanne",
+      "code": "04034",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04700"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8822,
+          43.93
+        ]
+      },
+      "population": 1121,
+      "distanceKm": 89.73469657438156
+    },
+    {
+      "nom": "Volx",
+      "code": "04245",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04130"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8252,
+          43.8677
+        ]
+      },
+      "population": 3243,
+      "distanceKm": 89.78482218657669
+    },
+    {
+      "nom": "Barras",
+      "code": "04021",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04380"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0987,
+          44.0949
+        ]
+      },
+      "population": 139,
+      "distanceKm": 89.95842220363701
+    },
+    {
+      "nom": "Corbières-en-Provence",
+      "code": "04063",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04220"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7481,
+          43.7593
+        ]
+      },
+      "population": 1317,
+      "distanceKm": 90.05366906323718
+    },
+    {
+      "nom": "Puyloubier",
+      "code": "13079",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13114"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.6718,
+          43.5192
+        ]
+      },
+      "population": 1768,
+      "distanceKm": 90.07138579324807
+    },
+    {
+      "nom": "Saint-Étienne-de-Tinée",
+      "code": "06120",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06660"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9252,
+          44.2597
+        ]
+      },
+      "population": 1289,
+      "distanceKm": 90.15087670304604
+    },
+    {
+      "nom": "Manosque",
+      "code": "04112",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04100"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7896,
+          43.8293
+        ]
+      },
+      "population": 22718,
+      "distanceKm": 90.23499968941486
+    },
+    {
+      "nom": "La Cadière-d'Azur",
+      "code": "83027",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83740"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7231,
+          43.2026
+        ]
+      },
+      "population": 5739,
+      "distanceKm": 90.35623999135231
+    },
+    {
+      "nom": "La Javie",
+      "code": "04097",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04000",
+        "04420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3183,
+          44.197
+        ]
+      },
+      "population": 376,
+      "distanceKm": 90.56640032670124
+    },
+    {
+      "nom": "Bandol",
+      "code": "83009",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83150"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7488,
+          43.147
+        ]
+      },
+      "population": 8267,
+      "distanceKm": 90.57381738413865
+    },
+    {
+      "nom": "Beaujeu",
+      "code": "04024",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3714,
+          44.2144
+        ]
+      },
+      "population": 123,
+      "distanceKm": 90.6872002560643
+    },
+    {
+      "nom": "Allos",
+      "code": "04006",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04260"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6304,
+          44.269
+        ]
+      },
+      "population": 812,
+      "distanceKm": 91.32223114080296
+    },
+    {
+      "nom": "L'Escale",
+      "code": "04079",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04160"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0363,
+          44.0777
+        ]
+      },
+      "population": 1427,
+      "distanceKm": 91.663659880255
+    },
+    {
+      "nom": "Auriol",
+      "code": "13007",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13390"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.6559,
+          43.3594
+        ]
+      },
+      "population": 13037,
+      "distanceKm": 91.81510611325797
+    },
+    {
+      "nom": "Saint-Dalmas-le-Selvage",
+      "code": "06119",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06660"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8452,
+          44.281
+        ]
+      },
+      "population": 98,
+      "distanceKm": 91.94135438432346
+    },
+    {
+      "nom": "Niozelles",
+      "code": "04138",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04300"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8445,
+          43.933
+        ]
+      },
+      "population": 274,
+      "distanceKm": 92.39292277581772
+    },
+    {
+      "nom": "Lurs",
+      "code": "04106",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04700"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.878,
+          43.9674
+        ]
+      },
+      "population": 385,
+      "distanceKm": 92.49014685048061
+    },
+    {
+      "nom": "Jouques",
+      "code": "13048",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13490"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.6605,
+          43.6289
+        ]
+      },
+      "population": 4547,
+      "distanceKm": 92.65294851121523
+    },
+    {
+      "nom": "La Robine-sur-Galabre",
+      "code": "04167",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04000"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2328,
+          44.1883
+        ]
+      },
+      "population": 301,
+      "distanceKm": 92.75937820488414
+    },
+    {
+      "nom": "Ganagobie",
+      "code": "04091",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04310"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9113,
+          44.0026
+        ]
+      },
+      "population": 89,
+      "distanceKm": 92.89577186793541
+    },
+    {
+      "nom": "Saint-Cyr-sur-Mer",
+      "code": "83112",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83270"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7055,
+          43.17
+        ]
+      },
+      "population": 11658,
+      "distanceKm": 92.90699949427355
+    },
+    {
+      "nom": "Beaumont-de-Pertuis",
+      "code": "84014",
+      "codeDepartement": "84",
+      "codesPostaux": [
+        "84120"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.6978,
+          43.7372
+        ]
+      },
+      "population": 1130,
+      "distanceKm": 92.97767638273676
+    },
+    {
+      "nom": "Gémenos",
+      "code": "13042",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.6518,
+          43.2969
+        ]
+      },
+      "population": 6579,
+      "distanceKm": 93.25060984428185
+    },
+    {
+      "nom": "Saint-Maime",
+      "code": "04188",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04300"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7988,
+          43.8981
+        ]
+      },
+      "population": 923,
+      "distanceKm": 93.33766953499882
+    },
+    {
+      "nom": "Thoard",
+      "code": "04217",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04380"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1258,
+          44.1495
+        ]
+      },
+      "population": 744,
+      "distanceKm": 93.57033078887969
+    },
+    {
+      "nom": "La Bouilladisse",
+      "code": "13016",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13720"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.626,
+          43.3942
+        ]
+      },
+      "population": 6547,
+      "distanceKm": 93.8284982919636
+    },
+    {
+      "nom": "Pierrevert",
+      "code": "04152",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04860"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.725,
+          43.808
+        ]
+      },
+      "population": 3945,
+      "distanceKm": 93.87816305976692
+    },
+    {
+      "nom": "Peynier",
+      "code": "13072",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13790"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.6204,
+          43.4375
+        ]
+      },
+      "population": 3739,
+      "distanceKm": 94.02165076145727
+    },
+    {
+      "nom": "Rousset",
+      "code": "13087",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13790"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.6202,
+          43.4869
+        ]
+      },
+      "population": 5425,
+      "distanceKm": 94.04422372448232
+    },
+    {
+      "nom": "Château-Arnoux-Saint-Auban",
+      "code": "04049",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04160",
+        "04600"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9942,
+          44.0801
+        ]
+      },
+      "population": 5107,
+      "distanceKm": 94.11097459011124
+    },
+    {
+      "nom": "Peyruis",
+      "code": "04149",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04310"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9306,
+          44.0351
+        ]
+      },
+      "population": 2798,
+      "distanceKm": 94.15249217947589
+    },
+    {
+      "nom": "Tende",
+      "code": "06163",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06430"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.5499,
+          44.0971
+        ]
+      },
+      "population": 1775,
+      "distanceKm": 94.16073841795398
+    },
+    {
+      "nom": "Montfort",
+      "code": "04127",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04600"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9505,
+          44.0551
+        ]
+      },
+      "population": 343,
+      "distanceKm": 94.54135334031439
+    },
+    {
+      "nom": "Vauvenargues",
+      "code": "13111",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13126"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.6207,
+          43.5619
+        ]
+      },
+      "population": 1058,
+      "distanceKm": 94.62521248851029
+    },
+    {
+      "nom": "Dauphin",
+      "code": "04068",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04300"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7765,
+          43.8947
+        ]
+      },
+      "population": 838,
+      "distanceKm": 94.6722274869417
+    },
+    {
+      "nom": "Pierrerue",
+      "code": "04151",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04300"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8394,
+          43.9645
+        ]
+      },
+      "population": 529,
+      "distanceKm": 94.76252429456434
+    },
+    {
+      "nom": "Saint-Martin-les-Eaux",
+      "code": "04190",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04300"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7429,
+          43.8693
+        ]
+      },
+      "population": 120,
+      "distanceKm": 95.62082985280888
+    },
+    {
+      "nom": "Mirabeau",
+      "code": "84076",
+      "codeDepartement": "84",
+      "codesPostaux": [
+        "84120"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.6482,
+          43.7035
+        ]
+      },
+      "population": 1450,
+      "distanceKm": 95.62362787551832
+    },
+    {
+      "nom": "Volonne",
+      "code": "04244",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04290"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0333,
+          44.1232
+        ]
+      },
+      "population": 1633,
+      "distanceKm": 95.67834587778677
+    },
+    {
+      "nom": "Le Vernet",
+      "code": "04237",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04140"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4153,
+          44.2762
+        ]
+      },
+      "population": 132,
+      "distanceKm": 95.96588563590274
+    },
+    {
+      "nom": "Hautes-Duyes",
+      "code": "04177",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04380"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.1719,
+          44.1969
+        ]
+      },
+      "population": 53,
+      "distanceKm": 96.00694529971408
+    },
+    {
+      "nom": "Saint-Antonin-sur-Bayon",
+      "code": "13090",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13100"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.5972,
+          43.5191
+        ]
+      },
+      "population": 126,
+      "distanceKm": 96.07127840863906
+    },
+    {
+      "nom": "Roquefort-la-Bédoule",
+      "code": "13085",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13830"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.6297,
+          43.2518
+        ]
+      },
+      "population": 5798,
+      "distanceKm": 96.09508887492386
+    },
+    {
+      "nom": "La Destrousse",
+      "code": "13031",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13112"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.5984,
+          43.3788
+        ]
+      },
+      "population": 4133,
+      "distanceKm": 96.20008280196758
+    },
+    {
+      "nom": "Ceyreste",
+      "code": "13023",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13600"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.6354,
+          43.2215
+        ]
+      },
+      "population": 4863,
+      "distanceKm": 96.5221686585809
+    },
+    {
+      "nom": "Uvernet-Fours",
+      "code": "04226",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04400"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6708,
+          44.3202
+        ]
+      },
+      "population": 499,
+      "distanceKm": 96.60553732769142
+    },
+    {
+      "nom": "Roquevaire",
+      "code": "13086",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13360"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.598,
+          43.3452
+        ]
+      },
+      "population": 8915,
+      "distanceKm": 96.66055578081688
+    },
+    {
+      "nom": "Belcodène",
+      "code": "13013",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13720"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.5846,
+          43.4231
+        ]
+      },
+      "population": 2009,
+      "distanceKm": 96.96851788860754
+    },
+    {
+      "nom": "Sigonce",
+      "code": "04206",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04300"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8505,
+          44.0087
+        ]
+      },
+      "population": 419,
+      "distanceKm": 97.06532604697169
+    },
+    {
+      "nom": "Montfuron",
+      "code": "04128",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04110"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.6901,
+          43.8289
+        ]
+      },
+      "population": 217,
+      "distanceKm": 97.39153642703523
+    },
+    {
+      "nom": "Verdaches",
+      "code": "04235",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04140"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3432,
+          44.2718
+        ]
+      },
+      "population": 61,
+      "distanceKm": 97.44888398770922
+    },
+    {
+      "nom": "Le Castellard-Mélan",
+      "code": "04040",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04380"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.135,
+          44.1995
+        ]
+      },
+      "population": 64,
+      "distanceKm": 97.79984622766099
+    },
+    {
+      "nom": "Villemus",
+      "code": "04241",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04110"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7065,
+          43.8627
+        ]
+      },
+      "population": 192,
+      "distanceKm": 97.85961177441266
+    },
+    {
+      "nom": "Forcalquier",
+      "code": "04088",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04300"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7842,
+          43.9582
+        ]
+      },
+      "population": 5222,
+      "distanceKm": 97.95778956088073
+    },
+    {
+      "nom": "Châteauneuf-le-Rouge",
+      "code": "13025",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13790"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.5691,
+          43.4892
+        ]
+      },
+      "population": 2376,
+      "distanceKm": 98.17258028232104
+    },
+    {
+      "nom": "Sourribes",
+      "code": "04211",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04290"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0433,
+          44.1582
+        ]
+      },
+      "population": 174,
+      "distanceKm": 98.23073584212386
+    },
+    {
+      "nom": "Peypin",
+      "code": "13073",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13124"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.57,
+          43.3834
+        ]
+      },
+      "population": 5771,
+      "distanceKm": 98.4385082208807
+    },
+    {
+      "nom": "Châteauneuf-Val-Saint-Donat",
+      "code": "04053",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04200"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9289,
+          44.0951
+        ]
+      },
+      "population": 532,
+      "distanceKm": 98.91133730191827
+    },
+    {
+      "nom": "La Brigue",
+      "code": "06162",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06430"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.6496,
+          44.0897
+        ]
+      },
+      "population": 763,
+      "distanceKm": 98.98248395890161
+    },
+    {
+      "nom": "La Ciotat",
+      "code": "13028",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13600"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.6175,
+          43.1882
+        ]
+      },
+      "population": 38477,
+      "distanceKm": 98.9891857263034
+    },
+    {
+      "nom": "Saint-Michel-l'Observatoire",
+      "code": "04192",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04870"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7276,
+          43.9135
+        ]
+      },
+      "population": 1329,
+      "distanceKm": 99.108323436714
+    },
+    {
+      "nom": "Mallefougasse-Augès",
+      "code": "04109",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04230"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8998,
+          44.0766
+        ]
+      },
+      "population": 327,
+      "distanceKm": 99.1116471092405
+    },
+    {
+      "nom": "Peyrolles-en-Provence",
+      "code": "13074",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13860"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.5763,
+          43.6262
+        ]
+      },
+      "population": 5409,
+      "distanceKm": 99.24480753042928
+    },
+    {
+      "nom": "La Bastide-des-Jourdans",
+      "code": "84009",
+      "codeDepartement": "84",
+      "codesPostaux": [
+        "84240"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.6443,
+          43.7954
+        ]
+      },
+      "population": 1760,
+      "distanceKm": 99.282672511557
+    },
+    {
+      "nom": "Fuveau",
+      "code": "13040",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13710"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.5537,
+          43.4575
+        ]
+      },
+      "population": 10337,
+      "distanceKm": 99.36921330106368
+    },
+    {
+      "nom": "Revest-Saint-Martin",
+      "code": "04164",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04230"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8258,
+          44.0228
+        ]
+      },
+      "population": 79,
+      "distanceKm": 99.58698937214278
+    },
+    {
+      "nom": "Aubignosc",
+      "code": "04013",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04200"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9542,
+          44.1211
+        ]
+      },
+      "population": 616,
+      "distanceKm": 99.63020206505128
+    },
+    {
+      "nom": "Montlaux",
+      "code": "04130",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04230"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8443,
+          44.0405
+        ]
+      },
+      "population": 209,
+      "distanceKm": 99.70628578292528
+    },
+    {
+      "nom": "Mane",
+      "code": "04111",
+      "codeDepartement": "04",
+      "codesPostaux": [
+        "04300"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7419,
+          43.9426
+        ]
+      },
+      "population": 1410,
+      "distanceKm": 99.82509510867894
+    },
+    {
+      "nom": "Gréasque",
+      "code": "13046",
+      "codeDepartement": "13",
+      "codesPostaux": [
+        "13850"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.547,
+          43.4252
+        ]
+      },
+      "population": 4554,
+      "distanceKm": 99.9924035299073
+    }
+  ],
+  "studied": [
+    {
+      "nom": "Fréjus",
+      "code": "83061",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83370",
+        "83600"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7848,
+          43.4553
+        ]
+      },
+      "population": 59719,
+      "distanceKm": 0
+    },
+    {
+      "nom": "Saint-Raphaël",
+      "code": "83118",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83530",
+        "83700"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8483,
+          43.4582
+        ]
+      },
+      "population": 37113,
+      "distanceKm": 5.135588082470674
+    },
+    {
+      "nom": "Puget-sur-Argens",
+      "code": "83099",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83480"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6861,
+          43.4712
+        ]
+      },
+      "population": 8602,
+      "distanceKm": 8.159638819080838
+    },
+    {
+      "nom": "Roquebrune-sur-Argens",
+      "code": "83107",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83380",
+        "83520"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6525,
+          43.4282
+        ]
+      },
+      "population": 15442,
+      "distanceKm": 11.098275948408393
+    },
+    {
+      "nom": "Les Adrets-de-l'Estérel",
+      "code": "83001",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83600"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.8177,
+          43.5385
+        ]
+      },
+      "population": 2775,
+      "distanceKm": 9.62452842842279
+    },
+    {
+      "nom": "Sainte-Maxime",
+      "code": "83115",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83120"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6139,
+          43.3584
+        ]
+      },
+      "population": 14118,
+      "distanceKm": 17.51267575800873
+    },
+    {
+      "nom": "Saint-Tropez",
+      "code": "83119",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83990"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6638,
+          43.2619
+        ]
+      },
+      "population": 3582,
+      "distanceKm": 23.62554915306018
+    },
+    {
+      "nom": "Ramatuelle",
+      "code": "83101",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83350"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6449,
+          43.2115
+        ]
+      },
+      "population": 1888,
+      "distanceKm": 29.375999426348418
+    },
+    {
+      "nom": "Gassin",
+      "code": "83065",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83580"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5876,
+          43.2385
+        ]
+      },
+      "population": 2687,
+      "distanceKm": 28.903755614519547
+    },
+    {
+      "nom": "Cogolin",
+      "code": "83042",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83310"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5319,
+          43.2406
+        ]
+      },
+      "population": 12301,
+      "distanceKm": 31.43464664706283
+    },
+    {
+      "nom": "Grimaud",
+      "code": "83068",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83310"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5097,
+          43.2822
+        ]
+      },
+      "population": 4587,
+      "distanceKm": 29.410408077310073
+    },
+    {
+      "nom": "La Croix-Valmer",
+      "code": "83048",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83420"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.588,
+          43.1909
+        ]
+      },
+      "population": 3855,
+      "distanceKm": 33.4335379780819
+    },
+    {
+      "nom": "Cavalaire-sur-Mer",
+      "code": "83036",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83240"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5215,
+          43.1797
+        ]
+      },
+      "population": 8121,
+      "distanceKm": 37.3213396405497
+    },
+    {
+      "nom": "Le Muy",
+      "code": "83086",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83490"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.5844,
+          43.468
+        ]
+      },
+      "population": 10118,
+      "distanceKm": 16.23566689805471
+    },
+    {
+      "nom": "Draguignan",
+      "code": "83050",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83300"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4651,
+          43.5346
+        ]
+      },
+      "population": 40826,
+      "distanceKm": 27.254368360005774
+    },
+    {
+      "nom": "Trans-en-Provence",
+      "code": "83141",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83720"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4869,
+          43.5025
+        ]
+      },
+      "population": 6905,
+      "distanceKm": 24.60274593073384
+    },
+    {
+      "nom": "Les Arcs",
+      "code": "83004",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83460"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4862,
+          43.4533
+        ]
+      },
+      "population": 8109,
+      "distanceKm": 24.103732276860686
+    },
+    {
+      "nom": "Vidauban",
+      "code": "83148",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83550"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4599,
+          43.4071
+        ]
+      },
+      "population": 12608,
+      "distanceKm": 26.777480978008718
+    },
+    {
+      "nom": "Lorgues",
+      "code": "83072",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3588,
+          43.4734
+        ]
+      },
+      "population": 9849,
+      "distanceKm": 34.43943681901229
+    },
+    {
+      "nom": "Le Luc",
+      "code": "83073",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83340"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3107,
+          43.3855
+        ]
+      },
+      "population": 11310,
+      "distanceKm": 39.069003098723535
+    },
+    {
+      "nom": "Fayence",
+      "code": "83055",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6762,
+          43.6118
+        ]
+      },
+      "population": 6157,
+      "distanceKm": 19.480077603515134
+    },
+    {
+      "nom": "Tourrettes",
+      "code": "83138",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7252,
+          43.609
+        ]
+      },
+      "population": 2972,
+      "distanceKm": 17.753201922641622
+    },
+    {
+      "nom": "Montauroux",
+      "code": "83081",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7993,
+          43.5936
+        ]
+      },
+      "population": 7183,
+      "distanceKm": 15.422652212594842
+    },
+    {
+      "nom": "Callian",
+      "code": "83029",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7601,
+          43.6069
+        ]
+      },
+      "population": 3823,
+      "distanceKm": 16.974371847322608
+    },
+    {
+      "nom": "Seillans",
+      "code": "83124",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83440"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.6024,
+          43.6326
+        ]
+      },
+      "population": 2941,
+      "distanceKm": 24.592779182645803
+    },
+    {
+      "nom": "Bagnols-en-Forêt",
+      "code": "83008",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83600"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.7089,
+          43.5328
+        ]
+      },
+      "population": 3194,
+      "distanceKm": 10.571137530066109
+    },
+    {
+      "nom": "Brignoles",
+      "code": "83023",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83170"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0759,
+          43.3878
+        ]
+      },
+      "population": 17850,
+      "distanceKm": 57.742446535181884
+    },
+    {
+      "nom": "Hyères",
+      "code": "83069",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83400"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.2357,
+          43.1139
+        ]
+      },
+      "population": 55858,
+      "distanceKm": 58.451892778771615
+    },
+    {
+      "nom": "Toulon",
+      "code": "83137",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83000",
+        "83100",
+        "83200"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9334,
+          43.1364
+        ]
+      },
+      "population": 179116,
+      "distanceKm": 77.49257717745839
+    },
+    {
+      "nom": "La Garde",
+      "code": "83062",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83130"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.0162,
+          43.129
+        ]
+      },
+      "population": 26476,
+      "distanceKm": 72.0143894612599
+    },
+    {
+      "nom": "La Valette-du-Var",
+      "code": "83144",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83160"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.9893,
+          43.1484
+        ]
+      },
+      "population": 23719,
+      "distanceKm": 72.85925636851093
+    },
+    {
+      "nom": "La Seyne-sur-Mer",
+      "code": "83126",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83500"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.8789,
+          43.0837
+        ]
+      },
+      "population": 63732,
+      "distanceKm": 84.18394612577323
+    },
+    {
+      "nom": "Sanary-sur-Mer",
+      "code": "83123",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83110"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7951,
+          43.1374
+        ]
+      },
+      "population": 18538,
+      "distanceKm": 87.5487582789863
+    },
+    {
+      "nom": "Bandol",
+      "code": "83009",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83150"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7488,
+          43.147
+        ]
+      },
+      "population": 8267,
+      "distanceKm": 90.57381738413865
+    },
+    {
+      "nom": "Le Lavandou",
+      "code": "83070",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83980"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.4015,
+          43.1669
+        ]
+      },
+      "population": 6646,
+      "distanceKm": 44.61146987656681
+    },
+    {
+      "nom": "Bormes-les-Mimosas",
+      "code": "83019",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83230"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.3615,
+          43.1575
+        ]
+      },
+      "population": 8545,
+      "distanceKm": 47.641436152520946
+    },
+    {
+      "nom": "Saint-Cyr-sur-Mer",
+      "code": "83112",
+      "codeDepartement": "83",
+      "codesPostaux": [
+        "83270"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          5.7055,
+          43.17
+        ]
+      },
+      "population": 11658,
+      "distanceKm": 92.90699949427355
+    },
+    {
+      "nom": "Mandelieu-la-Napoule",
+      "code": "06079",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06210"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.918,
+          43.5334
+        ]
+      },
+      "population": 21640,
+      "distanceKm": 13.815400684107797
+    },
+    {
+      "nom": "Théoule-sur-Mer",
+      "code": "06138",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06590"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9303,
+          43.499
+        ]
+      },
+      "population": 1477,
+      "distanceKm": 12.706062827589264
+    },
+    {
+      "nom": "Cannes",
+      "code": "06029",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06150",
+        "06400"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0152,
+          43.5454
+        ]
+      },
+      "population": 74350,
+      "distanceKm": 21.11208727429405
+    },
+    {
+      "nom": "Le Cannet",
+      "code": "06030",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06110"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.001,
+          43.5745
+        ]
+      },
+      "population": 41938,
+      "distanceKm": 21.900302082330256
+    },
+    {
+      "nom": "Mougins",
+      "code": "06085",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06250"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0046,
+          43.5931
+        ]
+      },
+      "population": 19782,
+      "distanceKm": 23.42726241128385
+    },
+    {
+      "nom": "Grasse",
+      "code": "06069",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06130",
+        "06520"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.937,
+          43.656
+        ]
+      },
+      "population": 50970,
+      "distanceKm": 25.4650250883238
+    },
+    {
+      "nom": "Pégomas",
+      "code": "06090",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06580"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9213,
+          43.5886
+        ]
+      },
+      "population": 8240,
+      "distanceKm": 18.461543522977912
+    },
+    {
+      "nom": "Auribeau-sur-Siagne",
+      "code": "06007",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06810"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          6.9118,
+          43.6105
+        ]
+      },
+      "population": 3401,
+      "distanceKm": 20.065808752997185
+    },
+    {
+      "nom": "Vallauris",
+      "code": "06155",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06220"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0604,
+          43.5787
+        ]
+      },
+      "population": 29259,
+      "distanceKm": 26.117884902965947
+    },
+    {
+      "nom": "Antibes",
+      "code": "06004",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06160",
+        "06600"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1048,
+          43.5823
+        ]
+      },
+      "population": 77637,
+      "distanceKm": 29.41417769698163
+    },
+    {
+      "nom": "Valbonne",
+      "code": "06152",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06560"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0291,
+          43.6267
+        ]
+      },
+      "population": 11939,
+      "distanceKm": 27.404165664421296
+    },
+    {
+      "nom": "Biot",
+      "code": "06018",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06410"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0821,
+          43.6273
+        ]
+      },
+      "population": 10511,
+      "distanceKm": 30.65976371269678
+    },
+    {
+      "nom": "Villeneuve-Loubet",
+      "code": "06161",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06270"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0984,
+          43.647
+        ]
+      },
+      "population": 17548,
+      "distanceKm": 33.06197165129419
+    },
+    {
+      "nom": "Cagnes-sur-Mer",
+      "code": "06027",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06800"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1502,
+          43.6712
+        ]
+      },
+      "population": 53354,
+      "distanceKm": 37.98864731748283
+    },
+    {
+      "nom": "Saint-Laurent-du-Var",
+      "code": "06123",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06700"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1822,
+          43.6865
+        ]
+      },
+      "population": 32172,
+      "distanceKm": 41.06000845199128
+    },
+    {
+      "nom": "Nice",
+      "code": "06088",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06000",
+        "06100",
+        "06200",
+        "06300"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.2528,
+          43.7032
+        ]
+      },
+      "population": 357737,
+      "distanceKm": 46.70117923180066
+    },
+    {
+      "nom": "Vence",
+      "code": "06157",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06140"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.0995,
+          43.7373
+        ]
+      },
+      "population": 19917,
+      "distanceKm": 40.31752150563445
+    },
+    {
+      "nom": "Saint-Paul-de-Vence",
+      "code": "06128",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06570"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1196,
+          43.6928
+        ]
+      },
+      "population": 3203,
+      "distanceKm": 37.747396022863114
+    },
+    {
+      "nom": "Carros",
+      "code": "06033",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06510"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.1798,
+          43.785
+        ]
+      },
+      "population": 13803,
+      "distanceKm": 48.528682414975826
+    },
+    {
+      "nom": "La Trinité",
+      "code": "06149",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06340"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3413,
+          43.7415
+        ]
+      },
+      "population": 10602,
+      "distanceKm": 54.963171042320496
+    },
+    {
+      "nom": "Villefranche-sur-Mer",
+      "code": "06159",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06230"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3243,
+          43.7081
+        ]
+      },
+      "population": 5008,
+      "distanceKm": 51.755125266904805
+    },
+    {
+      "nom": "Beaulieu-sur-Mer",
+      "code": "06011",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06310"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3324,
+          43.7081
+        ]
+      },
+      "population": 3874,
+      "distanceKm": 52.30414324947606
+    },
+    {
+      "nom": "Saint-Jean-Cap-Ferrat",
+      "code": "06121",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06230"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.3349,
+          43.6883
+        ]
+      },
+      "population": 1531,
+      "distanceKm": 51.334637363906616
+    },
+    {
+      "nom": "Menton",
+      "code": "06083",
+      "codeDepartement": "06",
+      "codesPostaux": [
+        "06500"
+      ],
+      "centre": {
+        "type": "Point",
+        "coordinates": [
+          7.498,
+          43.7961
+        ]
+      },
+      "population": 30604,
+      "distanceKm": 68.78502195934654
+    }
+  ],
+  "aliases": [
+    {
+      "name": "Golfe-Juan",
+      "commune": "Vallauris",
+      "code": "06155"
+    },
+    {
+      "name": "Juan-les-Pins",
+      "commune": "Antibes",
+      "code": "06004"
+    }
+  ]
+}

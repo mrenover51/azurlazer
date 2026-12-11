@@ -1,0 +1,851 @@
+[
+  {
+    "slug": "decapage-volets-bois",
+    "keyword": "Décapage de volets en bois",
+    "variants": [
+      "décaper des volets",
+      "décapage persiennes",
+      "enlever peinture volets",
+      "retirer lasure volets"
+    ],
+    "material": "Bois",
+    "clients": "particuliers;menuisiers",
+    "problems": "peinture;vernis;lasure",
+    "results": "remise à nu;préparation avant peinture",
+    "intent": "commerciale",
+    "priority": "P1",
+    "url": "/prestations/decapage-volets-bois",
+    "status": "published",
+    "phase": 1,
+    "confirmation": "Faisabilité à étudier selon support; pas de garantie universelle",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "decapage-meubles",
+    "keyword": "Décapage de meubles anciens",
+    "variants": [
+      "décaper meuble",
+      "décapage meuble chêne",
+      "buffet",
+      "commode",
+      "table",
+      "chaise",
+      "enlever vernis meuble",
+      "meubles de cuisine"
+    ],
+    "material": "Bois",
+    "clients": "particuliers;restaurateurs",
+    "problems": "peinture;vernis;cire",
+    "results": "rénovation;restauration;bois brut",
+    "intent": "commerciale",
+    "priority": "P1",
+    "url": "/prestations/decapage-meubles",
+    "status": "published",
+    "phase": 1,
+    "confirmation": "Faisabilité à étudier selon support; pas de garantie universelle",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "decapage-portails",
+    "keyword": "Décapage de portails métalliques",
+    "variants": [
+      "enlever peinture portail",
+      "dérouillage portail",
+      "grille",
+      "garde-corps",
+      "clôture",
+      "ferronnerie",
+      "volets métalliques",
+      "mobilier jardin"
+    ],
+    "material": "Métal",
+    "clients": "particuliers;ferronniers",
+    "problems": "corrosion;oxydation;peinture",
+    "results": "remise à nu;préparation avant peinture",
+    "intent": "commerciale",
+    "priority": "P1",
+    "url": "/prestations/decapage-portails",
+    "status": "published",
+    "phase": 1,
+    "confirmation": "Faisabilité à étudier selon support; pas de garantie universelle",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "decapage-escaliers",
+    "keyword": "Décapage d’escalier en bois",
+    "variants": [
+      "rénover escalier bois",
+      "décapage rampe",
+      "balustres",
+      "marches",
+      "retirer vernis escalier"
+    ],
+    "material": "Bois",
+    "clients": "particuliers;bâtiment",
+    "problems": "vernis;peinture;usure",
+    "results": "rénovation;préparation de finition",
+    "intent": "commerciale",
+    "priority": "P1",
+    "url": "/prestations/decapage-escaliers",
+    "status": "published",
+    "phase": 1,
+    "confirmation": "Faisabilité à étudier selon support; pas de garantie universelle",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "decapage-poutres",
+    "keyword": "Décapage de poutres apparentes",
+    "variants": [
+      "aérogommage poutres",
+      "boiseries",
+      "retirer peinture poutres",
+      "bois ancien"
+    ],
+    "material": "Bois",
+    "clients": "particuliers;bâtiment",
+    "problems": "vernis;peinture",
+    "results": "retrouver bois;préparation finition",
+    "intent": "commerciale",
+    "priority": "P1",
+    "url": "/prestations/decapage-poutres",
+    "status": "published",
+    "phase": 1,
+    "confirmation": "Faisabilité à étudier selon support; pas de garantie universelle",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "nettoyage-pieces-mecaniques",
+    "keyword": "Nettoyage de pièces mécaniques",
+    "variants": [
+      "pièces automobiles",
+      "pièces moteur",
+      "cylindre moteur",
+      "carter",
+      "dérouillage pièces",
+      "pièces collection",
+      "pièces moto"
+    ],
+    "material": "Métal",
+    "clients": "garages;industrie;particuliers",
+    "problems": "corrosion;résidus;revêtements",
+    "results": "nettoyage;préparation;inspection",
+    "intent": "commerciale",
+    "priority": "P1",
+    "url": "/prestations/nettoyage-pieces-mecaniques",
+    "status": "published",
+    "phase": 1,
+    "confirmation": "Faisabilité à étudier selon support; pas de garantie universelle",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "decapage-helices-bateau",
+    "keyword": "Décapage d’hélice de bateau",
+    "variants": [
+      "nettoyage hélice marine",
+      "pièces nautiques",
+      "corrosion marine",
+      "pièces métalliques bateau"
+    ],
+    "material": "Métal",
+    "clients": "nautisme;chantiers navals;particuliers",
+    "problems": "corrosion;dépôts;revêtement",
+    "results": "nettoyage;préparation de surface",
+    "intent": "commerciale",
+    "priority": "P1",
+    "url": "/prestations/decapage-helices-bateau",
+    "status": "published",
+    "phase": 1,
+    "confirmation": "Faisabilité à étudier selon support; pas de garantie universelle",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "nettoyage-pierre",
+    "keyword": "Nettoyage de pierre naturelle",
+    "variants": [
+      "mur pierre",
+      "muret",
+      "briques",
+      "enlever peinture pierre",
+      "nettoyer pierres anciennes"
+    ],
+    "material": "Pierre",
+    "clients": "particuliers;bâtiment",
+    "problems": "salissure;peinture;dépôts",
+    "results": "nettoyage;aspect de surface",
+    "intent": "commerciale",
+    "priority": "P1",
+    "url": "/prestations/nettoyage-pierre",
+    "status": "published",
+    "phase": 1,
+    "confirmation": "Faisabilité à étudier selon support; pas de garantie universelle",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "nettoyage-terrasses",
+    "keyword": "Nettoyage de terrasses en pierre",
+    "variants": [
+      "patio",
+      "dallage",
+      "pavés",
+      "nettoyage sol extérieur"
+    ],
+    "material": "Pierre",
+    "clients": "particuliers;bâtiment",
+    "problems": "salissure;tache;dépôts",
+    "results": "nettoyage;remise en état de surface",
+    "intent": "commerciale",
+    "priority": "P1",
+    "url": "/prestations/nettoyage-terrasses",
+    "status": "published",
+    "phase": 1,
+    "confirmation": "Faisabilité à étudier selon support; pas de garantie universelle",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "decapage-radiateurs",
+    "keyword": "Décapage de radiateurs en fonte",
+    "variants": [
+      "sablage radiateur",
+      "enlever peinture radiateur",
+      "restauration radiateur fonte"
+    ],
+    "material": "Fonte",
+    "clients": "particuliers;chauffagistes",
+    "problems": "peinture;corrosion",
+    "results": "remise à nu",
+    "intent": "commerciale",
+    "priority": "P2",
+    "url": "/prestations/decapage-radiateurs",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "decapage-portes-bois",
+    "keyword": "Décapage de portes en bois",
+    "variants": [
+      "porte ancienne",
+      "porte garage bois",
+      "enlever peinture porte"
+    ],
+    "material": "Bois",
+    "clients": "particuliers;menuisiers",
+    "problems": "peinture;vernis",
+    "results": "rénovation",
+    "intent": "commerciale",
+    "priority": "P2",
+    "url": "/prestations/decapage-portes-bois",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "decapage-bardages",
+    "keyword": "Décapage de bardages et chalets",
+    "variants": [
+      "décapage chalet",
+      "retirer lasure bardage",
+      "boiserie extérieure"
+    ],
+    "material": "Bois",
+    "clients": "bâtiment;particuliers",
+    "problems": "lasure;peinture",
+    "results": "rénovation",
+    "intent": "commerciale",
+    "priority": "P3",
+    "url": "/prestations/decapage-bardages",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "decapage-charpentes",
+    "keyword": "Décapage de charpentes",
+    "variants": [
+      "aérogommage charpente",
+      "nettoyage charpente ancienne"
+    ],
+    "material": "Bois",
+    "clients": "bâtiment;patrimoine",
+    "problems": "revêtement;salissure",
+    "results": "mise à nu",
+    "intent": "commerciale",
+    "priority": "P3",
+    "url": "/prestations/decapage-charpentes",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "decapage-terrasses-bois",
+    "keyword": "Décapage de terrasses en bois",
+    "variants": [
+      "enlever saturateur",
+      "nettoyage lames terrasse",
+      "retirer lasure terrasse"
+    ],
+    "material": "Bois",
+    "clients": "particuliers",
+    "problems": "revêtement;salissure",
+    "results": "rénovation",
+    "intent": "commerciale",
+    "priority": "P3",
+    "url": "/prestations/decapage-terrasses-bois",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "nettoyage-pieces-aluminium",
+    "keyword": "Nettoyage de pièces en aluminium",
+    "variants": [
+      "décapage alu",
+      "enlever peinture aluminium",
+      "oxydation alu"
+    ],
+    "material": "Aluminium",
+    "clients": "mécanique;industrie",
+    "problems": "oxydation;peinture",
+    "results": "nettoyage;préparation",
+    "intent": "commerciale",
+    "priority": "P2",
+    "url": "/prestations/nettoyage-pieces-aluminium",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "nettoyage-inox",
+    "keyword": "Nettoyage de pièces en inox",
+    "variants": [
+      "décapage inox",
+      "nettoyage acier inoxydable"
+    ],
+    "material": "Inox",
+    "clients": "industrie",
+    "problems": "traces;dépôts",
+    "results": "préparation",
+    "intent": "commerciale",
+    "priority": "P3",
+    "url": "/prestations/nettoyage-inox",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "decapage-structures-metalliques",
+    "keyword": "Décapage de structures métalliques",
+    "variants": [
+      "poutre acier",
+      "charpente métal",
+      "enlever peinture industrielle"
+    ],
+    "material": "Acier",
+    "clients": "industrie;bâtiment",
+    "problems": "corrosion;peinture",
+    "results": "préparation peinture",
+    "intent": "commerciale",
+    "priority": "P2",
+    "url": "/prestations/decapage-structures-metalliques",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "decapage-jantes",
+    "keyword": "Décapage de jantes",
+    "variants": [
+      "sablage jantes",
+      "décapage jantes aluminium"
+    ],
+    "material": "Métal",
+    "clients": "automobile;particuliers",
+    "problems": "peinture;oxydation",
+    "results": "préparation finition",
+    "intent": "commerciale",
+    "priority": "P3",
+    "url": "/prestations/decapage-jantes",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "decapage-chassis",
+    "keyword": "Décapage de châssis automobile",
+    "variants": [
+      "restauration voiture ancienne",
+      "dérouillage châssis"
+    ],
+    "material": "Métal",
+    "clients": "automobile;collectionneurs",
+    "problems": "rouille;revêtement",
+    "results": "restauration",
+    "intent": "commerciale",
+    "priority": "P3",
+    "url": "/prestations/decapage-chassis",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "nettoyage-culasses",
+    "keyword": "Nettoyage de culasses et blocs moteurs",
+    "variants": [
+      "décapage culasse",
+      "nettoyer bloc moteur"
+    ],
+    "material": "Métal",
+    "clients": "mécanique;garages",
+    "problems": "résidus;oxydation",
+    "results": "nettoyage",
+    "intent": "commerciale",
+    "priority": "P3",
+    "url": "/prestations/nettoyage-culasses",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "boiseries-nautiques",
+    "keyword": "Rénovation de boiseries de bateau",
+    "variants": [
+      "mobilier nautique",
+      "retirer vernis bateau",
+      "bateau ancien"
+    ],
+    "material": "Bois",
+    "clients": "nautisme",
+    "problems": "vernis;peinture",
+    "results": "rénovation",
+    "intent": "commerciale",
+    "priority": "P3",
+    "url": "/prestations/boiseries-nautiques",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "nettoyage-moteur-marin",
+    "keyword": "Nettoyage de pièces de moteur marin",
+    "variants": [
+      "décapage pièces moteur bateau",
+      "corrosion pièces marines"
+    ],
+    "material": "Métal",
+    "clients": "nautisme",
+    "problems": "corrosion;résidus",
+    "results": "nettoyage",
+    "intent": "commerciale",
+    "priority": "P2",
+    "url": "/prestations/nettoyage-moteur-marin",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "nettoyage-facades",
+    "keyword": "Nettoyage de façades en pierre",
+    "variants": [
+      "décapage façade",
+      "nettoyage façade ancienne"
+    ],
+    "material": "Pierre",
+    "clients": "bâtiment;copropriétés",
+    "problems": "salissure;peinture",
+    "results": "rénovation",
+    "intent": "commerciale",
+    "priority": "P3",
+    "url": "/prestations/nettoyage-facades",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "nettoyage-patrimoine",
+    "keyword": "Nettoyage de patrimoine",
+    "variants": [
+      "sculpture",
+      "monument",
+      "cheminée pierre",
+      "nettoyage pierre ancienne"
+    ],
+    "material": "Pierre",
+    "clients": "collectivités;patrimoine",
+    "problems": "salissure;revêtement",
+    "results": "conservation",
+    "intent": "commerciale",
+    "priority": "P3",
+    "url": "/prestations/nettoyage-patrimoine",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "retrait-graffitis",
+    "keyword": "Retrait de graffitis",
+    "variants": [
+      "enlever tag pierre",
+      "nettoyer graffiti mur"
+    ],
+    "material": "Pierre",
+    "clients": "collectivités;bâtiment",
+    "problems": "graffiti;peinture",
+    "results": "nettoyage",
+    "intent": "commerciale",
+    "priority": "P3",
+    "url": "/prestations/retrait-graffitis",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "nettoyage-moules",
+    "keyword": "Nettoyage de moules industriels",
+    "variants": [
+      "nettoyage laser moule",
+      "décapage outillage"
+    ],
+    "material": "Métal",
+    "clients": "industrie",
+    "problems": "résidus;revêtement",
+    "results": "maintenance",
+    "intent": "commerciale",
+    "priority": "P3",
+    "url": "/prestations/nettoyage-moules",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "nettoyage-machines",
+    "keyword": "Nettoyage de machines et outillages",
+    "variants": [
+      "pièces production",
+      "nettoyage équipements industriels"
+    ],
+    "material": "Métal",
+    "clients": "industrie",
+    "problems": "dépôts;corrosion",
+    "results": "maintenance",
+    "intent": "commerciale",
+    "priority": "P3",
+    "url": "/prestations/nettoyage-machines",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "nettoyage-soudures",
+    "keyword": "Nettoyage de soudures",
+    "variants": [
+      "préparation avant soudure",
+      "nettoyage cordons soudure"
+    ],
+    "material": "Métal",
+    "clients": "métalliers;industrie",
+    "problems": "traces;oxydation",
+    "results": "préparation",
+    "intent": "commerciale",
+    "priority": "P3",
+    "url": "/prestations/nettoyage-soudures",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "degraissage",
+    "keyword": "Dégraissage de pièces",
+    "variants": [
+      "enlever graisse",
+      "nettoyage pièce grasse"
+    ],
+    "material": "Métal",
+    "clients": "mécanique;industrie",
+    "problems": "graisse;huile",
+    "results": "propreté",
+    "intent": "commerciale",
+    "priority": "P3",
+    "url": "/prestations/degraissage",
+    "status": "planned",
+    "phase": 2,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "decapage-laser",
+    "keyword": "Décapage laser",
+    "variants": [
+      "nettoyage laser",
+      "dérouillage laser",
+      "sans projection abrasif",
+      "retrait corrosion laser"
+    ],
+    "material": "Métal",
+    "clients": "professionnels;particuliers",
+    "problems": "corrosion;peinture;revêtement",
+    "results": "préparation;nettoyage",
+    "intent": "commerciale",
+    "priority": "P1",
+    "url": "/decapage-laser",
+    "status": "published",
+    "phase": 1,
+    "confirmation": "Faisabilité à étudier selon support; pas de garantie universelle",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "aerogommage",
+    "keyword": "Aérogommage",
+    "variants": [
+      "aerogommage",
+      "microgommage",
+      "microsablage",
+      "alternative sablage",
+      "décapage basse pression"
+    ],
+    "material": "Bois;Métal;Pierre",
+    "clients": "professionnels;particuliers",
+    "problems": "peinture;vernis;rouille",
+    "results": "remise à nu",
+    "intent": "commerciale",
+    "priority": "P1",
+    "url": "/aerogommage",
+    "status": "published",
+    "phase": 1,
+    "confirmation": "Faisabilité à étudier selon support; pas de garantie universelle",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "laser-ou-aerogommage",
+    "keyword": "Laser ou aérogommage",
+    "variants": [
+      "différence sablage aérogommage",
+      "alternative sablage traditionnel",
+      "laser vs sablage",
+      "entreprise sablage"
+    ],
+    "material": "Tous",
+    "clients": "professionnels;particuliers",
+    "problems": "choix technique",
+    "results": "comparaison",
+    "intent": "informationnelle",
+    "priority": "P1",
+    "url": "/conseils/laser-ou-aerogommage",
+    "status": "published",
+    "phase": 1,
+    "confirmation": "Faisabilité à étudier selon support; pas de garantie universelle",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "prix-decapage-volets",
+    "keyword": "Prix du décapage de volets",
+    "variants": [
+      "combien coûte décapage volets",
+      "tarif aérogommage volets"
+    ],
+    "material": "Bois",
+    "clients": "particuliers",
+    "problems": "budget",
+    "results": "devis",
+    "intent": "commerciale informationnelle",
+    "priority": "P2",
+    "url": "/conseils/prix-decapage-volets",
+    "status": "planned",
+    "phase": 3,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "comment-decaper-des-volets",
+    "keyword": "Comment décaper des volets sans les abîmer",
+    "variants": [
+      "décaper ou remplacer volets",
+      "enlever peinture bois",
+      "retirer lasure"
+    ],
+    "material": "Bois",
+    "clients": "particuliers",
+    "problems": "peinture;bois fragile",
+    "results": "conseil",
+    "intent": "informationnelle",
+    "priority": "P2",
+    "url": "/conseils/comment-decaper-des-volets",
+    "status": "planned",
+    "phase": 3,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "comment-decaper-un-meuble",
+    "keyword": "Comment décaper un meuble ancien",
+    "variants": [
+      "enlever vernis meuble",
+      "retirer peinture buffet",
+      "meuble plaqué"
+    ],
+    "material": "Bois",
+    "clients": "particuliers",
+    "problems": "vernis;peinture",
+    "results": "conseil",
+    "intent": "informationnelle",
+    "priority": "P2",
+    "url": "/conseils/comment-decaper-un-meuble",
+    "status": "planned",
+    "phase": 3,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "comment-enlever-la-rouille",
+    "keyword": "Comment enlever la rouille sur un portail",
+    "variants": [
+      "retirer corrosion métal",
+      "rénover ferronnerie ancienne"
+    ],
+    "material": "Métal",
+    "clients": "particuliers;ferronniers",
+    "problems": "rouille",
+    "results": "préparation protection",
+    "intent": "informationnelle",
+    "priority": "P2",
+    "url": "/conseils/comment-enlever-la-rouille",
+    "status": "planned",
+    "phase": 3,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "prix-decapage",
+    "keyword": "Quels facteurs déterminent le prix d’un décapage",
+    "variants": [
+      "tarif décapage",
+      "devis nettoyage laser",
+      "coût aérogommage"
+    ],
+    "material": "Tous",
+    "clients": "professionnels;particuliers",
+    "problems": "budget",
+    "results": "devis",
+    "intent": "commerciale informationnelle",
+    "priority": "P2",
+    "url": "/conseils/prix-decapage",
+    "status": "planned",
+    "phase": 3,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "materiaux-laser",
+    "keyword": "Quels matériaux peut-on décaper au laser",
+    "variants": [
+      "laser aluminium",
+      "laser pierre",
+      "support compatible laser"
+    ],
+    "material": "Tous",
+    "clients": "professionnels;particuliers",
+    "problems": "compatibilité",
+    "results": "conseil",
+    "intent": "informationnelle",
+    "priority": "P3",
+    "url": "/conseils/materiaux-laser",
+    "status": "planned",
+    "phase": 3,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "preparation-avant-peinture",
+    "keyword": "Comment préparer une surface avant peinture",
+    "variants": [
+      "remise à nu métal",
+      "retirer ancien revêtement"
+    ],
+    "material": "Métal;Bois",
+    "clients": "professionnels;particuliers",
+    "problems": "ancien revêtement",
+    "results": "adhérence finition",
+    "intent": "informationnelle",
+    "priority": "P2",
+    "url": "/conseils/preparation-avant-peinture",
+    "status": "planned",
+    "phase": 3,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "comment-renover-escalier",
+    "keyword": "Comment rénover un escalier en bois",
+    "variants": [
+      "retirer vernis marches",
+      "décaper rampe"
+    ],
+    "material": "Bois",
+    "clients": "particuliers",
+    "problems": "vernis;usure",
+    "results": "conseil",
+    "intent": "informationnelle",
+    "priority": "P3",
+    "url": "/conseils/comment-renover-escalier",
+    "status": "planned",
+    "phase": 3,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "comment-nettoyer-helice",
+    "keyword": "Comment nettoyer une hélice de bateau",
+    "variants": [
+      "corrosion hélice",
+      "décapage hélice marine"
+    ],
+    "material": "Métal",
+    "clients": "nautisme;particuliers",
+    "problems": "corrosion;dépôts",
+    "results": "conseil",
+    "intent": "informationnelle",
+    "priority": "P2",
+    "url": "/conseils/comment-nettoyer-helice",
+    "status": "planned",
+    "phase": 3,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  },
+  {
+    "slug": "comment-decaper-radiateur",
+    "keyword": "Comment décaper un radiateur en fonte",
+    "variants": [
+      "sablage fonte",
+      "retirer peinture radiateur"
+    ],
+    "material": "Fonte",
+    "clients": "particuliers",
+    "problems": "peinture",
+    "results": "conseil",
+    "intent": "informationnelle",
+    "priority": "P3",
+    "url": "/conseils/comment-decaper-radiateur",
+    "status": "planned",
+    "phase": 3,
+    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
+    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
+  }
+]

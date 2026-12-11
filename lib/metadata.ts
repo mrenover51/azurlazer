@@ -6,6 +6,11 @@ export function pageMetadata(title: string, description: string, path: string): 
   return {
     title,
     description,
+    robots: { index: true, follow: true },
+    twitter: {
+      card: "summary_large_image", title, description,
+      images: [new URL(company.logo, company.siteUrl).toString()],
+    },
     alternates: absoluteUrl ? { canonical: absoluteUrl } : undefined,
     openGraph: {
       title,
