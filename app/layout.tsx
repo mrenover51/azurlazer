@@ -13,6 +13,9 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 
 export const metadata: Metadata = {
   metadataBase: new URL(company.siteUrl),
+  verification: {
+    other: { "msvalidate.01": "D1A4AFE2A4241E549639D15306AD1DEF" },
+  },
   title: { default: "AZUR LASER | Décapage laser et aérogommage", template: "%s | AZUR LASER" },
   description: "Décapage laser et aérogommage à Fréjus et dans le Var pour retirer rouille, peinture, vernis et salissures sur métal, bois, pierre et brique.",
 };
