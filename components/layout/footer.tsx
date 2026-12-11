@@ -15,13 +15,13 @@ export function Footer() {
         <FooterColumn title="Informations" links={[["Mentions légales", "/mentions-legales"], ["Politique de confidentialité", "/politique-confidentialite"]]} />
         <div className="footer-column">
           <h2>Contact</h2>
-          <p>{company.phone}</p><p>{company.email}</p><p>Fréjus - Var</p><p>Rayon principal d’environ 100 km · projets étudiés en région PACA</p>
+          <a href={`tel:${company.phoneHref}`}>{company.phone}</a><a href={`mailto:${company.email}`}>{company.email}</a><p>{company.location}</p><p>{company.intervention.radius}</p>
         </div>
       </div>
       <div className="shell footer-bottom">
         <span className="footer-copyright">
-          © {new Date().getFullYear()} AZUR LASER <span aria-hidden="true">·</span> Site créé par{" "}
-          <a href="https://mrdstudio.fr" target="_blank" rel="noopener noreferrer">MRD Studio</a>
+          © {new Date().getFullYear()} AZUR LASER <span aria-hidden="true">·</span> Site réalisé par{" "}
+          <a href="https://mrdstudio.fr" target="_blank" rel="noopener noreferrer">mrdstudio.fr</a>
         </span>
         <span>Décapage laser &amp; aérogommage</span>
       </div>
@@ -30,5 +30,5 @@ export function Footer() {
 }
 
 function FooterColumn({ title, links }: { title: string; links: readonly (readonly [string, string])[] }) {
-  return <div className="footer-column"><h2>{title}</h2>{links.map(([label, href]) => <Link href={href} key={href}>{label}</Link>)}</div>;
+  return <div className="footer-column"><h2>{title}</h2>{links.map(([label, href]) => <Link href={href} prefetch={href === "/mentions-legales" ? false : undefined} key={href}>{label}</Link>)}</div>;
 }

@@ -14,6 +14,7 @@ export function pageMetadata(title: string, description: string, path: string): 
       locale: "fr_FR",
       siteName: company.name,
       url: absoluteUrl,
+      images: [{ url: new URL(company.logo, company.siteUrl).toString(), alt: "AZUR LASER — Décapage laser et aérogommage" }],
     },
   };
 }

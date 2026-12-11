@@ -52,9 +52,9 @@ export function InterventionExplorer() {
     <section className={styles.explorer} aria-labelledby="zone-heading">
       <div className={styles.intro}>
         <p className="section-eyebrow"><span />Notre secteur</p>
-        <h2 id="zone-heading">Au départ de Fréjus, jusqu’à chez vous.</h2>
-        <p>Nous nous déplaçons sur site pour les particuliers et les professionnels, dans le Var et les Alpes-Maritimes.</p>
-        <div className={styles.facts}><div><strong>Fréjus <small>(83)</small></strong><span>Notre point de départ</span></div><div><strong>≈ 100 km</strong><span>Notre rayon habituel</span></div></div>
+        <h2 id="zone-heading">À proximité de Fréjus, jusqu’à chez vous.</h2>
+        <p>Basée à Roquebrune-sur-Argens, AZUR LASER intervient dans le Var et les Alpes-Maritimes. Les interventions chez les clients et sur rendez-vous sont à confirmer lors de votre demande.</p>
+        <div className={styles.facts}><div><strong>Fréjus <small>(83)</small></strong><span>Repère de notre secteur commercial</span></div><div><strong>≈ 100 km</strong><span>Notre rayon habituel</span></div></div>
         <form className={styles.search} onSubmit={search}>
           <label htmlFor="project-city">Dans quelle ville se trouve votre projet ?</label>
           <p id="city-help">Saisissez une commune française ou son code postal, puis choisissez le bon résultat.</p>

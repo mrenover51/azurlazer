@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/layout/footer";
+import { company } from "@/lib/company";
 import "./globals.css";
 import "./site.css";
 
@@ -9,10 +10,19 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(company.siteUrl),
   title: { default: "AZUR LASER | Décapage laser et aérogommage", template: "%s | AZUR LASER" },
   description: "Décapage laser et aérogommage à Fréjus et dans le Var pour retirer rouille, peinture, vernis et salissures sur métal, bois, pierre et brique.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
-  return <html lang="fr" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}><body><Header /><main>{children}</main><Footer /></body></html>;
+  const schema = {
+    "@context": "https://schema.org", "@type": "Organization", "@id": `${company.siteUrl}/#organization`,
+    name: company.name, url: company.siteUrl, logo: new URL(company.logo, company.siteUrl).toString(),
+    telephone: company.phoneHref, email: company.email,
+    description: "Décapage laser et aérogommage sur site, à proximité de Fréjus, dans le Var et les Alpes-Maritimes.",
+    areaServed: [...company.intervention.departments, ...company.intervention.mainCities],
+    hasOfferCatalog: { "@type": "OfferCatalog", name: "Prestations de décapage", itemListElement: company.services.map(name => ({ "@type": "Offer", itemOffered: { "@type": "Service", name, provider: { "@id": `${company.siteUrl}/#organization` } } })) },
+  };
+  return <html lang="fr" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}><body><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} /><Header /><main>{children}</main><Footer /></body></html>;
 }

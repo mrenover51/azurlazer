@@ -189,11 +189,21 @@
 .form-notice { margin: 0 0 22px; padding: 14px; color: #c9d7e3; background: #0b1b29; border-left: 2px solid var(--blue-bright); font-size: 12px; line-height: 1.55; }
 .contact-form button { border: 0; cursor: pointer; }
 .contact-form button:disabled { opacity: .65; cursor: wait; }
+.contact-form button:disabled { cursor: not-allowed; }
+.form-help, .form-privacy { color: #aebdca; font-size: 13px; line-height: 1.7; }
+.form-help { margin: 0 0 24px; }
+.form-privacy { margin: 26px 0; }
+.form-privacy a, .form-notice a, .legal-content a { color: var(--blue-bright); text-decoration: underline; text-underline-offset: 3px; }
+.contact-detail p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+.contact-detail a, .footer-column a, .legal-content { overflow-wrap: anywhere; }
+.form-grid > *, .contact-layout > *, .footer-grid > * { min-width: 0; }
+.contact-form .primary-button { max-width: 100%; white-space: normal; }
 
 .legal-content { padding-block: 85px 110px; max-width: 940px; }
 .legal-content section { padding: 28px 0; border-bottom: 1px solid var(--line); }
 .legal-content h2 { margin: 0 0 15px; font-size: 19px; text-transform: uppercase; }
 .legal-content p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.legal-content p + p { margin-top: 16px; }
 
 .site-footer { padding-top: 70px; background: #02050a; border-top: 1px solid var(--line); }
 .footer-grid { display: grid; grid-template-columns: 1.5fr repeat(4, 1fr); gap: 45px; padding-bottom: 60px; }

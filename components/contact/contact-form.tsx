@@ -1,39 +1,56 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
-import { FormEvent, useState } from "react";
+import { FormEvent, useRef, useState } from "react";
+import { contactLimits, requestTypes, services, supports } from "@/lib/contact-rules";
 
-export function ContactForm() {
-  const [status, setStatus] = useState<"idle" | "checking" | "unconfigured">("idle");
-  function submit(event: FormEvent<HTMLFormElement>) {
+export function ContactForm({ available, phone, phoneHref, email }: { available: boolean; phone: string; phoneHref: string; email: string }) {
+  const [status, setStatus] = useState<"idle" | "sending" | "error" | "sent">("idle");
+  const [message, setMessage] = useState("");
+  const startedAt = useRef<number | null>(null);
+  async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
-    if (!form.reportValidity()) return;
-    setStatus("checking");
-    window.setTimeout(() => setStatus("unconfigured"), 350);
+    if (!form.reportValidity() || status === "sending") return;
+    if (!available) { setMessage("L’envoi est indisponible : contactez-nous directement. Aucune demande n’a été envoyée."); setStatus("error"); return; }
+    const data = new FormData(form);
+    data.set("startedAt", String(startedAt.current ?? Date.now()));
+    const photos = data.getAll("photos").filter((file): file is File => file instanceof File && file.size > 0);
+    if (photos.length > contactLimits.maxPhotos || photos.some(file => file.size > contactLimits.maxFileBytes || !["image/jpeg", "image/png", "image/webp"].includes(file.type))) {
+      setStatus("error"); setMessage("Joignez au maximum trois photos JPG, PNG ou WebP de 750 ko maximum chacune."); return;
+    }
+    setStatus("sending"); setMessage("");
+    try {
+      const response = await fetch("/api/contact", { method: "POST", body: data, signal: AbortSignal.timeout(25000) });
+      const result = await response.json();
+      if (!response.ok) { setStatus("error"); setMessage(result.message ?? "La transmission n’a pas pu être confirmée. Contactez-nous directement."); return; }
+      setStatus("sent"); setMessage(result.message); form.reset(); startedAt.current = null;
+    } catch { setStatus("error"); setMessage("La transmission n’a pas pu être confirmée. Évitez les envois répétés et contactez-nous directement."); }
   }
-  return (
-    <form className="contact-form" onSubmit={submit} noValidate={false}>
-      <div className="honeypot" aria-hidden="true"><label htmlFor="website">Votre site</label><input id="website" name="website" type="text" tabIndex={-1} autoComplete="off" /></div>
-      <div className="form-grid">
-        <Field label="Nom *" name="lastName" required /><Field label="Prénom" name="firstName" />
-        <Field label="Entreprise" name="company" /><Field label="Téléphone *" name="phone" type="tel" required />
-        <Field label="Email *" name="email" type="email" required /><Field label="Code postal *" name="postalCode" inputMode="numeric" pattern="[0-9]{5}" required />
-        <Field label="Ville *" name="city" required />
-        <label>Type de demande *<select name="requestType" required defaultValue=""><option value="" disabled>Sélectionnez</option><option>Devis</option><option>Démonstration</option><option>Besoin professionnel récurrent</option><option>Conseil</option></select></label>
-        <label>Type de prestation *<select name="service" required defaultValue=""><option value="" disabled>Sélectionnez</option><option>Je ne sais pas / conseillez-moi</option><option>Décapage laser</option><option>Aérogommage</option></select></label>
-        <label>Type de support *<select name="support" required defaultValue=""><option value="" disabled>Sélectionnez</option>{["Métal", "Bois", "Pierre", "Brique", "Béton", "Autre"].map((value) => <option key={value}>{value}</option>)}</select></label>
-        <Field label="Surface approximative" name="surface" />
-        <label className="form-full">Description du projet *<textarea name="description" rows={6} required minLength={20} placeholder="Que souhaitez-vous décaper ? Que faut-il retirer ? Quelles sont les dimensions ?" /></label>
-        <label className="form-full file-field">Photos du projet<input name="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple /><small>JPG, PNG ou WebP. L’envoi sera activé avec le service de messagerie.</small></label>
-      </div>
-      <label className="consent"><input type="checkbox" name="consent" required /><span>J’accepte que les informations transmises soient utilisées pour répondre à ma demande. <Link href="/politique-confidentialite">Politique de confidentialité</Link>.</span></label>
-      {status === "unconfigured" && <p className="form-notice" role="status">Le formulaire est validé, mais l’envoi n’est pas encore configuré. Renseignez le service d’email avant la mise en ligne.</p>}
-      <button className="primary-button" type="submit" disabled={status === "checking"}>{status === "checking" ? "Vérification…" : "Parler de mon projet →"}</button>
-    </form>
-  );
+  return <form className="contact-form" action="/api/contact" method="post" encType="multipart/form-data" onSubmit={submit} onFocus={() => { startedAt.current ??= Date.now(); }}>
+    {!available && <p className="form-notice" role="status">Le formulaire est actuellement indisponible. Pour votre devis et vos photos, écrivez à <a href={`mailto:${email}`}>{email}</a> ou appelez le <a href={`tel:${phoneHref}`}>{phone}</a>. Aucune demande n’est envoyée par ce formulaire tant que la messagerie n’est pas activée.</p>}
+    <p className="form-help">Les champs marqués * sont nécessaires pour étudier votre demande. Les autres sont facultatifs.</p>
+    <div className="honeypot" aria-hidden="true"><label htmlFor="website">Votre site</label><input id="website" name="website" type="text" tabIndex={-1} autoComplete="off" /></div>
+    <div className="form-grid">
+      <Field label="Nom *" name="lastName" autoComplete="family-name" required /><Field label="Prénom *" name="firstName" autoComplete="given-name" required />
+      <Field label="Entreprise" name="company" autoComplete="organization" /><Field label="Téléphone *" name="phone" type="tel" autoComplete="tel" required />
+      <Field label="E-mail *" name="email" type="email" autoComplete="email" required /><Field label="Code postal *" name="postalCode" inputMode="numeric" autoComplete="postal-code" pattern="[0-9]{5}" required />
+      <Field label="Ville *" name="city" autoComplete="address-level2" required />
+      <Select label="Type de demande *" name="requestType" values={requestTypes} />
+      <Select label="Type de prestation *" name="service" values={services} />
+      <Select label="Type de support *" name="support" values={supports} />
+      <Field label="Surface approximative" name="surface" />
+      <label className="form-full">Description du projet *<textarea name="description" rows={6} required minLength={20} maxLength={5000} placeholder="Que souhaitez-vous décaper ? Que faut-il retirer ? Quelles sont les dimensions ?" /></label>
+      <label className="form-full file-field">Photos du support<input name="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple /><small>3 photos maximum, JPG, PNG ou WebP, 750 ko par photo. Évitez les personnes, documents confidentiels et données de localisation intégrées aux photos.</small></label>
+    </div>
+    <p className="form-privacy">Les informations recueillies sont utilisées par AZUR LASER pour traiter votre demande et vous recontacter au sujet de votre projet. Pour en savoir plus sur le traitement de vos données et vos droits, consultez notre <Link href="/politique-confidentialite">politique de confidentialité</Link>.</p>
+    {message && <p className="form-notice" role={status === "error" ? "alert" : "status"}>{message}</p>}
+    <button className="primary-button" type="submit" disabled={!available || status === "sending"}>{status === "sending" ? "Transmission…" : available ? "Parler de mon projet →" : "Envoi momentanément indisponible"}</button>
+  </form>;
 }
-
-function Field({ label, name, type = "text", required, ...props }: { label: string; name: string; type?: string; required?: boolean; inputMode?: "numeric"; pattern?: string }) {
-  return <label>{label}<input name={name} type={type} required={required} {...props} /></label>;
+function Select({ label, name, values }: { label: string; name: string; values: readonly string[] }) {
+  return <label>{label}<select name={name} required defaultValue=""><option value="" disabled>Sélectionnez</option>{values.map(value => <option key={value}>{value}</option>)}</select></label>;
+}
+function Field({ label, name, type = "text", required, ...props }: { label: string; name: string; type?: string; required?: boolean; autoComplete?: string; inputMode?: "numeric"; pattern?: string }) {
+  return <label>{label}<input name={name} type={type} required={required} maxLength={254} {...props} /></label>;
 }

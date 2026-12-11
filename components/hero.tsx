@@ -58,9 +58,9 @@ export function Hero() {
             <a className="primary-button" href="/contact">
               Demander un devis <span aria-hidden="true">→</span>
             </a>
-            <a className="phone-button" href={company.phoneHref ? `tel:${company.phoneHref}` : "/professionnels"} aria-label={company.phoneHref ? `Appeler le ${company.phone}` : "Découvrir nos solutions professionnelles"}>
+            <a className="phone-button" href={`tel:${company.phoneHref}`} aria-label={`Appeler le ${company.phone}`}>
               <span className="phone-icon" aria-hidden="true" />
-              {company.phoneHref ? company.phone : "Solutions professionnels"}
+              {company.phone}
             </a>
           </div>
         </div>
