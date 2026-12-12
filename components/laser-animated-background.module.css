@@ -1,0 +1,66 @@
+.root {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #03070d;
+  --laser-intensity: .5;
+}
+.surface {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, #03070d, transparent 12%, transparent 88%, #03070d),
+    repeating-linear-gradient(96deg, #bbd9ff04 0 1px, transparent 1px 5px),
+    linear-gradient(110deg, #03070d, #0a1620 48%, #03070d);
+}
+.scanner {
+  position: absolute;
+  inset: 0;
+  opacity: var(--laser-intensity);
+  animation: laser-scan 12s ease-in-out infinite;
+  animation-play-state: paused;
+}
+.scanner::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -90px;
+  height: 180px;
+  background: radial-gradient(ellipse at center, #008cff38, #007cff12 35%, transparent 72%);
+}
+.scanner::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #087cff 12%, #84d9ff 48%, #b4e8ff 50%, #087cff 88%, transparent);
+  box-shadow: 0 0 7px #00a8ff, 0 0 24px #087cff80;
+}
+.root[data-visible="true"][data-enabled="true"] .scanner { animation-play-state: running; }
+.root[data-enabled="false"] .scanner { opacity: 0; }
+.content { position: relative; z-index: 1; }
+.controls { display: flex; justify-content: flex-end; margin-bottom: 20px; }
+.toggle { background: #07111de6; border: 1px solid #087cff80; color: #d7eaff; border-radius: 4px; padding: 10px 14px; min-height: 44px; font: inherit; font-size: 12px; cursor: pointer; }
+.toggle:hover { background: #0a2440; }
+.toggle:focus-visible { outline: 2px solid #8bd9ff; outline-offset: 4px; }
+.subtle { --laser-intensity: .2; }
+@keyframes laser-scan {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(calc(100% - 2px)); }
+}
+@media (max-width: 1024px) {
+  .root { --laser-intensity: .32; }
+  .subtle { --laser-intensity: .14; }
+}
+@media (max-width: 767px) {
+  .root { --laser-intensity: .22; }
+  .subtle { --laser-intensity: .1; }
+  .scanner::after { height: 1px; box-shadow: 0 0 6px #00a8ff80, 0 0 16px #087cff40; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .root .scanner { animation: none; opacity: 0; }
+  .controls { display: none; }
+}

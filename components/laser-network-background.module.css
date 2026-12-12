@@ -1,0 +1,21 @@
+.root { position: relative; isolation: isolate; overflow: clip; background: radial-gradient(ellipse at 18% 40%, #071728 0, transparent 55%), linear-gradient(115deg, #03070d, #050d16 60%, #03070d); }
+.canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.content { position: relative; z-index: 1; }
+/* Scoped to the homepage: photographs, hero and comparison sweep retain their backgrounds. */
+.content > :global(.content-section), .content > :global(.home-area) { background-color: #03070d29; }
+.content > :global(.alt-section), .content > :global(.comparison-section) { background-color: #050b134d; }
+/* background-color alone cannot remove the opaque layers in these gradients. */
+.content > :global(.onsite-section) { background: radial-gradient(circle at 15% 30%, #007cff14, transparent 34%), #06101a29; }
+.content > :global(.home-area) { background: linear-gradient(100deg, #06111c38, #071a2a4d 58%, #050b1238); }
+.content > :global(.demo-section) { background: linear-gradient(105deg, #07335b80, #07162359 70%); }
+/* Preserve the hero image and overlay; open only the dark backing to the network. */
+.content > :global(.hero) { background: #03070d1a; }
+.controls { padding-block: 20px; display: flex; justify-content: flex-end; }
+.controls button { min-height: 44px; padding: 10px 16px; border: 1px solid #087cff80; border-radius: 4px; background: #07111d; color: #d7eaff; font: inherit; font-size: 13px; cursor: pointer; }
+.controls button:hover { background: #0a2440; }
+.controls button:focus-visible { outline: 2px solid #8bd9ff; outline-offset: 4px; }
+@media (max-width: 767px) {
+  /* The mobile hero photograph fills its section: a small transmission keeps the network visible. */
+  .content > :global(.hero) :global(.hero-media) { opacity: .82; }
+}
+@media (prefers-reduced-motion: reduce) { .canvas, .controls { display: none; } }

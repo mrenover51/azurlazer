@@ -1,0 +1,23 @@
+/** Artistic controls shared by every default LaserNetworkBackground instance. */
+export const LASER_NETWORK_CONFIG = {
+  pointCount: 54,
+  speed: 7,
+  connectionDistance: 290,
+  beamWidth: 1.05,
+  intensity: .75,
+  color: "#008cff",
+  cyanColor: "#67deff",
+  opacity: .92,
+  interactionStrength: .14,
+  pulseFrequency: .32,
+  brightnessGain: 2.25,
+  mobileMinimumPoints: 12,
+  desktopMinimumPoints: 20,
+  mobileDensity: .6,
+  tabletDensity: .8,
+  mobileConnectionDistance: 240,
+  mobilePulseLimit: 4,
+  desktopPulseLimit: 9,
+  longBeamCount: 3,
+  longBeamScreenRatio: .72,
+} as const;
