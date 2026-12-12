@@ -202,26 +202,6 @@
     "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
   },
   {
-    "slug": "decapage-radiateurs",
-    "keyword": "Décapage de radiateurs en fonte",
-    "variants": [
-      "sablage radiateur",
-      "enlever peinture radiateur",
-      "restauration radiateur fonte"
-    ],
-    "material": "Fonte",
-    "clients": "particuliers;chauffagistes",
-    "problems": "peinture;corrosion",
-    "results": "remise à nu",
-    "intent": "commerciale",
-    "priority": "P2",
-    "url": "/prestations/decapage-radiateurs",
-    "status": "planned",
-    "phase": 2,
-    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
-    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
-  },
-  {
     "slug": "decapage-portes-bois",
     "keyword": "Décapage de portes en bois",
     "variants": [
@@ -824,25 +804,6 @@
     "intent": "informationnelle",
     "priority": "P2",
     "url": "/conseils/comment-nettoyer-helice",
-    "status": "planned",
-    "phase": 3,
-    "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",
-    "source": "Hypothèse éditoriale issue du brief et du contenu existant; volumes non disponibles; à valider dans Search Console"
-  },
-  {
-    "slug": "comment-decaper-radiateur",
-    "keyword": "Comment décaper un radiateur en fonte",
-    "variants": [
-      "sablage fonte",
-      "retirer peinture radiateur"
-    ],
-    "material": "Fonte",
-    "clients": "particuliers",
-    "problems": "peinture",
-    "results": "conseil",
-    "intent": "informationnelle",
-    "priority": "P3",
-    "url": "/conseils/comment-decaper-radiateur",
     "status": "planned",
     "phase": 3,
     "confirmation": "Validation équipement, compétence, périmètre et preuve nécessaires avant publication",

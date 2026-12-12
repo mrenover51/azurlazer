@@ -44,7 +44,7 @@ Le gabarit 404 est également adapté à la charte, avec liens vers les prestati
 
 La première phase couvre les supports déjà présentés dans le site : bois/mobilier, ferronnerie, mécanique, pièces nautiques, pierre et sols extérieurs compatibles. Le répertoire secteurs explique les besoins de garages, artisans, bâtiment, nautisme et demandes industrielles ; les pages métiers détaillées restent différées.
 
-Sablage et microsablage sont des variantes sémantiques étudiées, pas des prestations annoncées comme nouvellement commercialisées. Radiateurs, moules, jantes, châssis, dégraissage, soudures, machines complètes, coques, antifouling, patrimoine protégé et autres applications spécialisées requièrent une confirmation. Aucun tarif, délai, avis, certification ou chantier n’a été inventé.
+Sablage et microsablage sont des variantes sémantiques étudiées, pas des prestations annoncées comme nouvellement commercialisées. moules, jantes, châssis, dégraissage, soudures, machines complètes, coques, antifouling, patrimoine protégé et autres applications spécialisées requièrent une confirmation. Aucun tarif, délai, avis, certification ou chantier n’a été inventé.
 
 ## Architecture, SEO et conversion
 

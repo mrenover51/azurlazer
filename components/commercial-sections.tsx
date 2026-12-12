@@ -21,7 +21,6 @@ const comparisons = [
   ["Métal et acier", "strong", "strong"],
   ["Portails et ferronneries", "adapted", "strong"],
   ["Retrait de rouille", "strong", "strong"],
-  ["Radiateurs en fonte", "adapted", "strong"],
   ["Pierre et brique", "conditional", "conditional"],
   ["Pièces mécaniques", "adapted", "conditional"],
   ["Pièces nautiques", "conditional", "conditional"],

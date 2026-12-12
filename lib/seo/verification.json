@@ -1,17 +1,17 @@
 {
   "pages": 25,
   "indexable": 23,
-  "planned404": 46,
+  "planned404": 44,
   "orphanPages": 0,
   "uniqueTitles": 25,
   "uniqueDescriptions": 25,
   "uniqueH1": 25,
-  "checkedResources": 52,
+  "checkedResources": 54,
   "googleValidation": "200, exact bytes and SHA256 preserved",
   "formPrefill": "passed",
   "localPageResponseMs": {
     "min": 3,
-    "max": 62
+    "max": 64
   },
   "coreWebVitals": "Not measured; real browser and field data required"
 }

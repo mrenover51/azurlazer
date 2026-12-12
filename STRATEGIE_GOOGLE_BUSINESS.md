@@ -12,7 +12,7 @@ Nom : AZUR LASER, tel qu’utilisé dans l’activité, sans ajout de mots-clés
 
 La disponibilité et le libellé exact des catégories dépendent de l’interface et peuvent évoluer. Chercher dans le sélecteur les catégories correspondant au nettoyage/décapage réellement proposé et, le cas échéant, au nettoyage industriel. Ne sélectionner « sablage », restauration de meubles ou entreprise de peinture que si la définition correspond vraiment à l’activité. Ces termes sont des pistes de recherche, pas une liste de catégories confirmées disponibles. Faire valider la catégorie principale par le gérant.
 
-Services proposés à décrire avec leurs limites : décapage laser, aérogommage, étude de volets, meubles, portails, escaliers, poutres, pièces mécaniques, hélices et surfaces en pierre. Ne pas annoncer coques, antifouling, traitement de monuments, radiateurs ou moules sans validation technique. Les services de la fiche doivent correspondre aux contenus et au périmètre du devis.
+Services proposés à décrire avec leurs limites : décapage laser, aérogommage, étude de volets, meubles, portails, escaliers, poutres, pièces mécaniques, hélices et surfaces en pierre. Ne pas annoncer coques, antifouling, traitement de monuments, moules sans validation technique. Les services de la fiche doivent correspondre aux contenus et au périmètre du devis.
 
 ## Proposition de description
 

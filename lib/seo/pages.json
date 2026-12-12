@@ -668,21 +668,6 @@
   },
   {
     "section": "prestations",
-    "slug": "decapage-radiateurs",
-    "status": "draft",
-    "phase": 2,
-    "label": "Décapage de radiateurs en fonte",
-    "title": "Décapage de radiateurs en fonte",
-    "description": "",
-    "intro": "",
-    "sections": [],
-    "faq": [],
-    "related": [],
-    "support": "Fonte",
-    "technique": "À conseiller"
-  },
-  {
-    "section": "prestations",
     "slug": "decapage-portes-bois",
     "status": "draft",
     "phase": 2,
@@ -1099,21 +1084,6 @@
     "faq": [],
     "related": [],
     "support": "Métal",
-    "technique": "À conseiller"
-  },
-  {
-    "section": "conseils",
-    "slug": "comment-decaper-radiateur",
-    "status": "draft",
-    "phase": 3,
-    "label": "Comment décaper un radiateur en fonte",
-    "title": "Comment décaper un radiateur en fonte",
-    "description": "",
-    "intro": "",
-    "sections": [],
-    "faq": [],
-    "related": [],
-    "support": "Fonte",
     "technique": "À conseiller"
   },
   {

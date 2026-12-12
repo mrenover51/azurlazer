@@ -8,17 +8,17 @@ Deux pages géographiques : /zone-intervention/var et /zone-intervention/alpes-m
 
 Les pages contiennent diagnostic du support, choix conditionnel de méthode, limites propres, informations de chiffrage, questions, liens pertinents et coordonnées directes. Elles ne prétendent pas illustrer un chantier grâce à une photo de banque d’images. Les comparateurs existants restent accessibles depuis les pages sans être dupliqués partout.
 
-## Phase 2 — applications et métiers, 26 sujets différés
+## Phase 2 — applications et métiers, 25 sujets différés
 
-Le registre lib/seo/pages.json répertorie les sujets exacts. Six pages métiers (automobile, nautisme, industrie, bâtiment, patrimoine, ferronnerie) et vingt applications spécialisées sont conditionnées à une validation du périmètre : radiateurs, portes, bardages/chalets, charpentes, terrasses bois, aluminium, inox, structures métalliques, jantes, châssis, culasses/blocs moteurs, boiseries nautiques, moteurs marins, façades, patrimoine, graffitis, moules, machines/outillages, soudures et dégraissage.
+Le registre lib/seo/pages.json répertorie les sujets exacts. Six pages métiers (automobile, nautisme, industrie, bâtiment, patrimoine, ferronnerie) et dix-neuf applications spécialisées sont conditionnées à une validation du périmètre : portes, bardages/chalets, charpentes, terrasses bois, aluminium, inox, structures métalliques, jantes, châssis, culasses/blocs moteurs, boiseries nautiques, moteurs marins, façades, patrimoine, graffitis, moules, machines/outillages, soudures et dégraissage.
 
 Pour chaque sujet : obtenir la capacité réelle de l’équipement, les matériaux acceptés, les exclusions, des exemples documentés, l’organisation et les droits des médias. Un sujet non confirmé peut être fusionné dans une page existante ou abandonné. Une demande de dégraissage n’est pas automatiquement satisfaite par du laser ; une restauration complète ne doit pas être promise au titre du décapage.
 
-## Phase 3 — guides et preuve locale, 20 sujets différés
+## Phase 3 — guides et preuve locale, 19 sujets différés
 
 Dix pages géographiques sont prévues comme candidates : Fréjus, Saint-Raphaël, Cannes, Saint-Tropez, Draguignan, Grasse, Antibes, Nice, Hyères, Toulon. Créer une page seulement si les projets et contraintes locales permettent un contenu distinct. L’adresse publique générale reste Roquebrune-sur-Argens ; aucune nouvelle agence.
 
-Dix guides candidats : prix des volets, décaper des volets, décaper un meuble, retirer la rouille, facteurs du prix, matériaux laser, préparation avant peinture, rénovation d’escalier, nettoyage d’hélice et radiateur en fonte. Distinguer une information de décision d’un tutoriel opératoire dangereux. Ne pas publier des tarifs non fournis ; expliquer les paramètres et ce qu’un devis doit décrire.
+Neuf guides candidats : prix des volets, décaper des volets, décaper un meuble, retirer la rouille, facteurs du prix, matériaux laser, préparation avant peinture, rénovation d’escalier, nettoyage d’hélice. Distinguer une information de décision d’un tutoriel opératoire dangereux. Ne pas publier des tarifs non fournis ; expliquer les paramètres et ce qu’un devis doit décrire.
 
 ## Critères de passage à publié
 
